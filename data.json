@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T08:33:53+00:00",
+  "updated_utc": "2027-01-02T07:52:52+00:00",
   "version": "V2",
   "source": "Yahoo Finance (unofficial)",
   "method": "V2: 3-left/3-right confirmed swing extrema, volatility-based minimum distance, pivot touch strength; H4 UTC 4h bins",
@@ -14,200 +14,200 @@
       "M30": {
         "status": "ok",
         "R": [
+          0.93589,
           0.93613,
           0.93632,
           0.93657,
-          0.93681,
-          0.93698,
-          0.93725
+          0.93671,
+          0.93681
         ],
         "S": [
-          0.9354,
-          0.93522,
-          0.93503,
+          0.93549,
+          0.93524,
+          0.9351,
+          0.93496,
           0.93483,
-          0.93464,
-          0.93428
+          0.9347
         ],
         "R_info": [
           {
+            "price": 0.93589,
+            "points": 21.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
             "price": 0.93613,
-            "points": 38.0,
+            "points": 45.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.93632,
-            "points": 57.0,
+            "points": 64.0,
             "touches": 4,
             "strength": "strong"
           },
           {
             "price": 0.93657,
-            "points": 82.0,
-            "touches": 2,
-            "strength": "medium"
+            "points": 89.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 0.93671,
+            "points": 103.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 0.93681,
-            "points": 106.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 0.93698,
-            "points": 123.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 0.93725,
-            "points": 150.0,
-            "touches": 5,
-            "strength": "strong"
+            "points": 113.0,
+            "touches": 1,
+            "strength": "normal"
           }
         ],
         "S_info": [
           {
-            "price": 0.9354,
-            "points": 35.0,
+            "price": 0.93549,
+            "points": 19.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 0.93524,
+            "points": 44.0,
             "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 0.93522,
-            "points": 53.0,
-            "touches": 4,
-            "strength": "strong"
+            "price": 0.9351,
+            "points": 58.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
-            "price": 0.93503,
+            "price": 0.93496,
             "points": 72.0,
-            "touches": 4,
+            "touches": 3,
             "strength": "strong"
           },
           {
             "price": 0.93483,
-            "points": 92.0,
-            "touches": 9,
+            "points": 85.0,
+            "touches": 5,
             "strength": "strong"
           },
           {
-            "price": 0.93464,
-            "points": 111.0,
-            "touches": 7,
+            "price": 0.9347,
+            "points": 98.0,
+            "touches": 5,
             "strength": "strong"
-          },
-          {
-            "price": 0.93428,
-            "points": 147.0,
-            "touches": 2,
-            "strength": "medium"
           }
         ],
-        "min_distance_points": 34.3,
-        "bars": 2771,
-        "asof": "2027-01-01 08:00:00+00:00",
-        "price": 0.93575
+        "min_distance_points": 10.0,
+        "bars": 2789,
+        "asof": "2027-01-01 23:00:00+00:00",
+        "price": 0.93568
       },
       "H1": {
         "status": "ok",
         "R": [
+          0.93595,
           0.93613,
           0.93632,
           0.93657,
           0.93681,
-          0.93725,
-          0.93744
+          0.93725
         ],
         "S": [
+          0.93549,
           0.93522,
           0.93503,
           0.93483,
-          0.93454,
-          0.93428,
-          0.9341
+          0.93469,
+          0.93454
         ],
         "R_info": [
           {
+            "price": 0.93595,
+            "points": 27.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 0.93613,
-            "points": 38.0,
+            "points": 45.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.93632,
-            "points": 57.0,
+            "points": 64.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 0.93657,
-            "points": 82.0,
+            "points": 89.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.93681,
-            "points": 106.0,
+            "points": 113.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.93725,
-            "points": 150.0,
+            "points": 157.0,
             "touches": 2,
             "strength": "medium"
-          },
-          {
-            "price": 0.93744,
-            "points": 169.0,
-            "touches": 5,
-            "strength": "strong"
           }
         ],
         "S_info": [
           {
+            "price": 0.93549,
+            "points": 19.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 0.93522,
-            "points": 53.0,
+            "points": 46.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.93503,
-            "points": 72.0,
+            "points": 65.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.93483,
-            "points": 92.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 0.93454,
-            "points": 121.0,
+            "points": 85.0,
             "touches": 2,
             "strength": "medium"
           },
           {
-            "price": 0.93428,
-            "points": 147.0,
+            "price": 0.93469,
+            "points": 99.0,
             "touches": 1,
             "strength": "normal"
           },
           {
-            "price": 0.9341,
-            "points": 165.0,
-            "touches": 5,
-            "strength": "strong"
+            "price": 0.93454,
+            "points": 114.0,
+            "touches": 1,
+            "strength": "normal"
           }
         ],
-        "min_distance_points": 36.0,
-        "bars": 16606,
-        "asof": "2027-01-01 07:00:00+00:00",
-        "price": 0.93575
+        "min_distance_points": 10.0,
+        "bars": 16622,
+        "asof": "2027-01-01 23:00:00+00:00",
+        "price": 0.93568
       },
       "H4": {
         "status": "ok",
@@ -230,37 +230,37 @@
         "R_info": [
           {
             "price": 0.93637,
-            "points": 62.0,
+            "points": 69.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.93744,
-            "points": 169.0,
+            "points": 176.0,
             "touches": 4,
             "strength": "strong"
           },
           {
             "price": 0.93842,
-            "points": 267.0,
+            "points": 274.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.93963,
-            "points": 388.0,
+            "points": 395.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.94437,
-            "points": 862.0,
+            "points": 869.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.94651,
-            "points": 1076.0,
+            "points": 1083.0,
             "touches": 1,
             "strength": "normal"
           }
@@ -268,45 +268,45 @@
         "S_info": [
           {
             "price": 0.93483,
-            "points": 92.0,
+            "points": 85.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.93454,
-            "points": 121.0,
+            "points": 114.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.93397,
-            "points": 178.0,
+            "points": 171.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.93323,
-            "points": 252.0,
+            "points": 245.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.93287,
-            "points": 288.0,
+            "points": 281.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.9323,
-            "points": 345.0,
+            "points": 338.0,
             "touches": 1,
             "strength": "normal"
           }
         ],
-        "min_distance_points": 54.0,
-        "bars": 4039,
-        "asof": "2027-01-01 03:00:00+00:00",
-        "price": 0.93575
+        "min_distance_points": 52.8,
+        "bars": 4043,
+        "asof": "2027-01-01 19:00:00+00:00",
+        "price": 0.93568
       },
       "D1": {
         "status": "ok",
@@ -412,299 +412,299 @@
       "M30": {
         "status": "ok",
         "R": [
-          0.56677,
-          0.56696,
-          0.56721,
-          0.56742,
-          0.5676,
-          0.5678
-        ],
-        "S": [
-          0.56609,
-          0.56557,
-          0.56529,
-          0.56516,
-          0.56503,
-          0.56479
-        ],
-        "R_info": [
-          {
-            "price": 0.56677,
-            "points": 27.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 0.56696,
-            "points": 46.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 0.56721,
-            "points": 71.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 0.56742,
-            "points": 92.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 0.5676,
-            "points": 110.0,
-            "touches": 7,
-            "strength": "strong"
-          },
-          {
-            "price": 0.5678,
-            "points": 130.0,
-            "touches": 4,
-            "strength": "strong"
-          }
-        ],
-        "S_info": [
-          {
-            "price": 0.56609,
-            "points": 41.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 0.56557,
-            "points": 93.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 0.56529,
-            "points": 121.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 0.56516,
-            "points": 134.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 0.56503,
-            "points": 147.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 0.56479,
-            "points": 171.0,
-            "touches": 2,
-            "strength": "medium"
-          }
-        ],
-        "min_distance_points": 26.7,
-        "bars": 2754,
-        "asof": "2027-01-01 08:00:00+00:00",
-        "price": 0.5665
-      },
-      "H1": {
-        "status": "ok",
-        "R": [
-          0.56686,
-          0.56703,
-          0.56721,
-          0.56749,
-          0.56765,
-          0.56781
-        ],
-        "S": [
-          0.56618,
-          0.566,
+          0.5657,
           0.56582,
-          0.56563,
-          0.56543,
-          0.56525
+          0.56625,
+          0.5664,
+          0.5665,
+          0.56668
+        ],
+        "S": [
+          0.56529,
+          0.56517,
+          0.56507,
+          0.56479,
+          0.56468,
+          0.56452
         ],
         "R_info": [
           {
-            "price": 0.56686,
-            "points": 36.0,
-            "touches": 15,
-            "strength": "strong"
-          },
-          {
-            "price": 0.56703,
-            "points": 53.0,
-            "touches": 13,
-            "strength": "strong"
-          },
-          {
-            "price": 0.56721,
-            "points": 71.0,
-            "touches": 11,
-            "strength": "strong"
-          },
-          {
-            "price": 0.56749,
-            "points": 99.0,
+            "price": 0.5657,
+            "points": 11.0,
             "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 0.56765,
-            "points": 115.0,
-            "touches": 13,
-            "strength": "strong"
-          },
-          {
-            "price": 0.56781,
-            "points": 131.0,
-            "touches": 14,
-            "strength": "strong"
-          }
-        ],
-        "S_info": [
-          {
-            "price": 0.56618,
-            "points": 32.0,
-            "touches": 6,
-            "strength": "strong"
-          },
-          {
-            "price": 0.566,
-            "points": 50.0,
-            "touches": 7,
             "strength": "strong"
           },
           {
             "price": 0.56582,
-            "points": 68.0,
-            "touches": 6,
+            "points": 23.0,
+            "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 0.56563,
-            "points": 87.0,
-            "touches": 12,
+            "price": 0.56625,
+            "points": 66.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 0.5664,
+            "points": 81.0,
+            "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 0.56543,
-            "points": 107.0,
-            "touches": 9,
-            "strength": "strong"
+            "price": 0.5665,
+            "points": 91.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
-            "price": 0.56525,
-            "points": 125.0,
-            "touches": 12,
+            "price": 0.56668,
+            "points": 109.0,
+            "touches": 4,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 31.4,
-        "bars": 16590,
-        "asof": "2027-01-01 07:00:00+00:00",
-        "price": 0.5665
-      },
-      "H4": {
-        "status": "ok",
-        "R": [
-          0.56703,
-          0.5673,
-          0.56765,
-          0.56791,
-          0.56833,
-          0.56857
-        ],
-        "S": [
-          0.566,
-          0.5655,
-          0.56501,
-          0.56477,
-          0.56455,
-          0.56411
-        ],
-        "R_info": [
+        "S_info": [
           {
-            "price": 0.56703,
-            "points": 53.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 0.5673,
-            "points": 80.0,
+            "price": 0.56529,
+            "points": 30.0,
             "touches": 4,
             "strength": "strong"
           },
           {
-            "price": 0.56765,
-            "points": 115.0,
+            "price": 0.56517,
+            "points": 42.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56507,
+            "points": 52.0,
             "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 0.56791,
-            "points": 141.0,
+            "price": 0.56479,
+            "points": 80.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 0.56468,
+            "points": 91.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56452,
+            "points": 107.0,
+            "touches": 5,
+            "strength": "strong"
+          }
+        ],
+        "min_distance_points": 10.0,
+        "bars": 2774,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 0.56559
+      },
+      "H1": {
+        "status": "ok",
+        "R": [
+          0.56586,
+          0.56598,
+          0.56611,
+          0.56625,
+          0.56641,
+          0.56655
+        ],
+        "S": [
+          0.56529,
+          0.56516,
+          0.56501,
+          0.56479,
+          0.56462,
+          0.56449
+        ],
+        "R_info": [
+          {
+            "price": 0.56586,
+            "points": 27.0,
+            "touches": 10,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56598,
+            "points": 39.0,
+            "touches": 11,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56611,
+            "points": 52.0,
+            "touches": 12,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56625,
+            "points": 66.0,
+            "touches": 8,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56641,
+            "points": 82.0,
             "touches": 6,
             "strength": "strong"
           },
           {
-            "price": 0.56833,
-            "points": 183.0,
+            "price": 0.56655,
+            "points": 96.0,
+            "touches": 7,
+            "strength": "strong"
+          }
+        ],
+        "S_info": [
+          {
+            "price": 0.56529,
+            "points": 30.0,
+            "touches": 8,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56516,
+            "points": 43.0,
+            "touches": 11,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56501,
+            "points": 58.0,
+            "touches": 9,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56479,
+            "points": 80.0,
+            "touches": 6,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56462,
+            "points": 97.0,
+            "touches": 10,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56449,
+            "points": 110.0,
+            "touches": 12,
+            "strength": "strong"
+          }
+        ],
+        "min_distance_points": 25.0,
+        "bars": 16605,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 0.56559
+      },
+      "H4": {
+        "status": "ok",
+        "R": [
+          0.56608,
+          0.56641,
+          0.56664,
+          0.56686,
+          0.56721,
+          0.56765
+        ],
+        "S": [
+          0.56501,
+          0.56477,
+          0.56455,
+          0.56411,
+          0.56373,
+          0.56351
+        ],
+        "R_info": [
+          {
+            "price": 0.56608,
+            "points": 49.0,
+            "touches": 7,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56641,
+            "points": 82.0,
             "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 0.56857,
-            "points": 207.0,
+            "price": 0.56664,
+            "points": 105.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 0.56686,
+            "points": 127.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56721,
+            "points": 162.0,
+            "touches": 5,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56765,
+            "points": 206.0,
             "touches": 3,
             "strength": "strong"
           }
         ],
         "S_info": [
           {
-            "price": 0.566,
-            "points": 50.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 0.5655,
-            "points": 100.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
             "price": 0.56501,
-            "points": 149.0,
+            "points": 58.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.56477,
-            "points": 173.0,
+            "points": 82.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 0.56455,
-            "points": 195.0,
+            "points": 104.0,
             "touches": 5,
             "strength": "strong"
           },
           {
             "price": 0.56411,
-            "points": 239.0,
+            "points": 148.0,
             "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56373,
+            "points": 186.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 0.56351,
+            "points": 208.0,
+            "touches": 5,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 45.8,
-        "bars": 4034,
-        "asof": "2027-01-01 03:00:00+00:00",
-        "price": 0.5665
+        "min_distance_points": 44.5,
+        "bars": 4038,
+        "asof": "2027-01-01 19:00:00+00:00",
+        "price": 0.56559
       },
       "D1": {
         "status": "ok",
@@ -828,37 +828,37 @@
         "R_info": [
           {
             "price": 105.451,
-            "points": 59.0,
+            "points": 67.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 105.464,
-            "points": 72.0,
+            "points": 80.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 105.503,
-            "points": 111.0,
+            "points": 119.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 105.519,
-            "points": 127.0,
+            "points": 135.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 105.535,
-            "points": 143.0,
+            "points": 151.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 105.556,
-            "points": 164.0,
+            "points": 172.0,
             "touches": 2,
             "strength": "medium"
           }
@@ -866,45 +866,45 @@
         "S_info": [
           {
             "price": 105.363,
-            "points": 29.0,
+            "points": 21.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 105.35,
-            "points": 42.0,
+            "points": 34.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 105.336,
-            "points": 56.0,
+            "points": 48.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 105.318,
-            "points": 74.0,
+            "points": 66.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 105.298,
-            "points": 94.0,
+            "points": 86.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 105.287,
-            "points": 105.0,
+            "points": 97.0,
             "touches": 3,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 21.6,
-        "bars": 2731,
-        "asof": "2027-01-01 08:00:00+00:00",
-        "price": 105.392
+        "min_distance_points": 10.0,
+        "bars": 2751,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 105.384
       },
       "H1": {
         "status": "ok",
@@ -912,9 +912,9 @@
           105.424,
           105.451,
           105.485,
-          105.503,
-          105.519,
-          105.535
+          105.498,
+          105.51,
+          105.532
         ],
         "S": [
           105.336,
@@ -927,37 +927,37 @@
         "R_info": [
           {
             "price": 105.424,
-            "points": 32.0,
+            "points": 40.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 105.451,
-            "points": 59.0,
+            "points": 67.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 105.485,
-            "points": 93.0,
-            "touches": 2,
-            "strength": "medium"
+            "points": 101.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
-            "price": 105.503,
-            "points": 111.0,
+            "price": 105.498,
+            "points": 114.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 105.51,
+            "points": 126.0,
             "touches": 4,
             "strength": "strong"
           },
           {
-            "price": 105.519,
-            "points": 127.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 105.535,
-            "points": 143.0,
+            "price": 105.532,
+            "points": 148.0,
             "touches": 2,
             "strength": "medium"
           }
@@ -965,55 +965,55 @@
         "S_info": [
           {
             "price": 105.336,
-            "points": 56.0,
+            "points": 48.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 105.303,
-            "points": 89.0,
+            "points": 81.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 105.287,
-            "points": 105.0,
+            "points": 97.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 105.271,
-            "points": 121.0,
+            "points": 113.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 105.253,
-            "points": 139.0,
+            "points": 131.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 105.232,
-            "points": 160.0,
+            "points": 152.0,
             "touches": 3,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 29.7,
-        "bars": 16534,
-        "asof": "2027-01-01 07:00:00+00:00",
-        "price": 105.392
+        "min_distance_points": 19.8,
+        "bars": 16549,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 105.384
       },
       "H4": {
         "status": "ok",
         "R": [
+          105.451,
           105.772,
           105.936,
           106.041,
           106.128,
-          106.175,
-          106.25
+          106.175
         ],
         "S": [
           105.195,
@@ -1025,38 +1025,38 @@
         ],
         "R_info": [
           {
+            "price": 105.451,
+            "points": 67.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 105.772,
-            "points": 380.0,
-            "touches": 3,
+            "points": 388.0,
+            "touches": 4,
             "strength": "strong"
           },
           {
             "price": 105.936,
-            "points": 544.0,
+            "points": 552.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 106.041,
-            "points": 649.0,
+            "points": 657.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 106.128,
-            "points": 736.0,
+            "points": 744.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 106.175,
-            "points": 783.0,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
-            "price": 106.25,
-            "points": 858.0,
+            "points": 791.0,
             "touches": 1,
             "strength": "normal"
           }
@@ -1064,45 +1064,45 @@
         "S_info": [
           {
             "price": 105.195,
-            "points": 197.0,
+            "points": 189.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 105.044,
-            "points": 348.0,
+            "points": 340.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 104.888,
-            "points": 504.0,
+            "points": 496.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 104.718,
-            "points": 674.0,
+            "points": 666.0,
             "touches": 4,
             "strength": "strong"
           },
           {
             "price": 104.629,
-            "points": 763.0,
+            "points": 755.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 104.559,
-            "points": 833.0,
+            "points": 825.0,
             "touches": 1,
             "strength": "normal"
           }
         ],
-        "min_distance_points": 64.9,
-        "bars": 4018,
-        "asof": "2027-01-01 03:00:00+00:00",
-        "price": 105.392
+        "min_distance_points": 64.6,
+        "bars": 4022,
+        "asof": "2027-01-01 19:00:00+00:00",
+        "price": 105.384
       },
       "D1": {
         "status": "ok",
@@ -1208,12 +1208,12 @@
       "M30": {
         "status": "ok",
         "R": [
+          1.21737,
           1.21771,
           1.21796,
           1.21839,
           1.21854,
-          1.21885,
-          1.21903
+          1.21885
         ],
         "S": [
           1.21712,
@@ -1225,189 +1225,189 @@
         ],
         "R_info": [
           {
+            "price": 1.21737,
+            "points": 10.0,
+            "touches": 6,
+            "strength": "strong"
+          },
+          {
             "price": 1.21771,
-            "points": 34.0,
+            "points": 44.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.21796,
-            "points": 59.0,
+            "points": 69.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.21839,
-            "points": 102.0,
+            "points": 112.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.21854,
-            "points": 117.0,
+            "points": 127.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.21885,
-            "points": 148.0,
+            "points": 158.0,
             "touches": 2,
             "strength": "medium"
-          },
-          {
-            "price": 1.21903,
-            "points": 166.0,
-            "touches": 1,
-            "strength": "normal"
           }
         ],
         "S_info": [
           {
             "price": 1.21712,
-            "points": 25.0,
+            "points": 15.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.21666,
-            "points": 71.0,
+            "points": 61.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.21655,
-            "points": 82.0,
+            "points": 72.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.21585,
-            "points": 152.0,
+            "points": 142.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.21545,
-            "points": 192.0,
+            "points": 182.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.21528,
-            "points": 209.0,
+            "points": 199.0,
             "touches": 1,
             "strength": "normal"
           }
         ],
-        "min_distance_points": 21.1,
-        "bars": 2760,
-        "asof": "2027-01-01 08:00:00+00:00",
-        "price": 1.21737
+        "min_distance_points": 10.0,
+        "bars": 2776,
+        "asof": "2027-01-01 23:00:00+00:00",
+        "price": 1.21727
       },
       "H1": {
         "status": "ok",
         "R": [
+          1.21746,
           1.21771,
-          1.21787,
+          1.21784,
+          1.21799,
           1.21818,
-          1.21835,
-          1.2186,
-          1.2188
+          1.21831
         ],
         "S": [
+          1.21712,
           1.21694,
-          1.21674,
+          1.21682,
+          1.21669,
           1.21644,
-          1.21622,
-          1.21595,
-          1.21576
+          1.21634
         ],
         "R_info": [
           {
-            "price": 1.21771,
-            "points": 34.0,
+            "price": 1.21746,
+            "points": 19.0,
             "touches": 4,
             "strength": "strong"
           },
           {
-            "price": 1.21787,
-            "points": 50.0,
-            "touches": 6,
+            "price": 1.21771,
+            "points": 44.0,
+            "touches": 3,
             "strength": "strong"
+          },
+          {
+            "price": 1.21784,
+            "points": 57.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 1.21799,
+            "points": 72.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
             "price": 1.21818,
-            "points": 81.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 1.21835,
-            "points": 98.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 1.2186,
-            "points": 123.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 1.2188,
-            "points": 143.0,
+            "points": 91.0,
             "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 1.21831,
+            "points": 104.0,
+            "touches": 4,
             "strength": "strong"
           }
         ],
         "S_info": [
           {
+            "price": 1.21712,
+            "points": 15.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
             "price": 1.21694,
-            "points": 43.0,
+            "points": 33.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 1.21682,
+            "points": 45.0,
             "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 1.21674,
-            "points": 63.0,
-            "touches": 4,
-            "strength": "strong"
+            "price": 1.21669,
+            "points": 58.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
             "price": 1.21644,
+            "points": 83.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 1.21634,
             "points": 93.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 1.21622,
-            "points": 115.0,
-            "touches": 6,
-            "strength": "strong"
-          },
-          {
-            "price": 1.21595,
-            "points": 142.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 1.21576,
-            "points": 161.0,
-            "touches": 4,
+            "touches": 3,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 32.5,
-        "bars": 16599,
-        "asof": "2027-01-01 07:00:00+00:00",
-        "price": 1.21737
+        "min_distance_points": 14.4,
+        "bars": 16615,
+        "asof": "2027-01-01 23:00:00+00:00",
+        "price": 1.21727
       },
       "H4": {
         "status": "ok",
         "R": [
-          1.21818,
-          1.2186,
+          1.21799,
+          1.21847,
           1.21903,
           1.21935,
           1.21967,
@@ -1423,38 +1423,38 @@
         ],
         "R_info": [
           {
-            "price": 1.21818,
-            "points": 81.0,
+            "price": 1.21799,
+            "points": 72.0,
+            "touches": 5,
+            "strength": "strong"
+          },
+          {
+            "price": 1.21847,
+            "points": 120.0,
             "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 1.2186,
-            "points": 123.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
             "price": 1.21903,
-            "points": 166.0,
+            "points": 176.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.21935,
-            "points": 198.0,
+            "points": 208.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.21967,
-            "points": 230.0,
+            "points": 240.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.22073,
-            "points": 336.0,
+            "points": 346.0,
             "touches": 1,
             "strength": "normal"
           }
@@ -1462,45 +1462,45 @@
         "S_info": [
           {
             "price": 1.21637,
-            "points": 100.0,
+            "points": 90.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.21595,
-            "points": 142.0,
+            "points": 132.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.2153,
-            "points": 207.0,
+            "points": 197.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.21489,
-            "points": 248.0,
+            "points": 238.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.2135,
-            "points": 387.0,
+            "points": 377.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.21315,
-            "points": 422.0,
+            "points": 412.0,
             "touches": 5,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 63.6,
-        "bars": 4035,
-        "asof": "2027-01-01 03:00:00+00:00",
-        "price": 1.21737
+        "min_distance_points": 61.2,
+        "bars": 4039,
+        "asof": "2027-01-01 19:00:00+00:00",
+        "price": 1.21727
       },
       "D1": {
         "status": "ok",
@@ -1624,37 +1624,37 @@
         "R_info": [
           {
             "price": 0.64805,
-            "points": 25.2,
+            "points": 29.4,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 0.64821,
-            "points": 42.0,
+            "points": 46.2,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.64893,
-            "points": 113.5,
+            "points": 117.7,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.64918,
-            "points": 138.8,
+            "points": 143.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 0.64939,
-            "points": 159.9,
+            "points": 164.1,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.6496,
-            "points": 180.9,
+            "points": 185.1,
             "touches": 2,
             "strength": "medium"
           }
@@ -1662,45 +1662,45 @@
         "S_info": [
           {
             "price": 0.64758,
-            "points": 21.0,
+            "points": 16.8,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.64746,
-            "points": 33.6,
+            "points": 29.4,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.64733,
-            "points": 46.1,
+            "points": 41.9,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 0.64717,
-            "points": 62.9,
+            "points": 58.7,
             "touches": 5,
             "strength": "strong"
           },
           {
             "price": 0.64658,
-            "points": 121.5,
+            "points": 117.3,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.64637,
-            "points": 142.4,
+            "points": 138.2,
             "touches": 1,
             "strength": "normal"
           }
         ],
         "min_distance_points": 10.0,
-        "bars": 2770,
-        "asof": "2027-01-01 08:00:00+00:00",
-        "price": 0.64779
+        "bars": 2791,
+        "asof": "2027-01-01 23:00:00+00:00",
+        "price": 0.64775
       },
       "H1": {
         "status": "ok",
@@ -1723,37 +1723,37 @@
         "R_info": [
           {
             "price": 0.64796,
-            "points": 16.8,
+            "points": 21.0,
             "touches": 6,
             "strength": "strong"
           },
           {
             "price": 0.64813,
-            "points": 33.6,
+            "points": 37.8,
             "touches": 7,
             "strength": "strong"
           },
           {
             "price": 0.6483,
-            "points": 50.4,
+            "points": 54.6,
             "touches": 4,
             "strength": "strong"
           },
           {
             "price": 0.64851,
-            "points": 71.4,
+            "points": 75.6,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.64863,
-            "points": 84.0,
+            "points": 88.2,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.6488,
-            "points": 100.9,
+            "points": 105.1,
             "touches": 3,
             "strength": "strong"
           }
@@ -1761,50 +1761,50 @@
         "S_info": [
           {
             "price": 0.64763,
-            "points": 16.8,
+            "points": 12.6,
             "touches": 4,
             "strength": "strong"
           },
           {
             "price": 0.64746,
-            "points": 33.6,
+            "points": 29.4,
             "touches": 8,
             "strength": "strong"
           },
           {
             "price": 0.64736,
-            "points": 43.6,
+            "points": 39.4,
             "touches": 9,
             "strength": "strong"
           },
           {
             "price": 0.64725,
-            "points": 54.5,
+            "points": 50.3,
             "touches": 4,
             "strength": "strong"
           },
           {
             "price": 0.64711,
-            "points": 68.3,
+            "points": 64.1,
             "touches": 4,
             "strength": "strong"
           },
           {
             "price": 0.647,
-            "points": 79.6,
+            "points": 75.4,
             "touches": 6,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 13.6,
-        "bars": 16607,
-        "asof": "2027-01-01 07:00:00+00:00",
-        "price": 0.64779
+        "min_distance_points": 10.0,
+        "bars": 16623,
+        "asof": "2027-01-01 23:00:00+00:00",
+        "price": 0.64775
       },
       "H4": {
         "status": "ok",
         "R": [
-          0.64813,
+          0.64805,
           0.64889,
           0.64914,
           0.64961,
@@ -1813,46 +1813,46 @@
         ],
         "S": [
           0.6474,
+          0.64725,
           0.64708,
           0.64685,
           0.64667,
-          0.6465,
-          0.64612
+          0.6465
         ],
         "R_info": [
           {
-            "price": 0.64813,
-            "points": 33.6,
+            "price": 0.64805,
+            "points": 29.4,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.64889,
-            "points": 109.3,
+            "points": 113.5,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.64914,
-            "points": 134.6,
+            "points": 138.8,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.64961,
-            "points": 181.4,
+            "points": 185.6,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.64981,
-            "points": 202.1,
+            "points": 206.2,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 0.65033,
-            "points": 253.6,
+            "points": 257.8,
             "touches": 3,
             "strength": "strong"
           }
@@ -1860,45 +1860,45 @@
         "S_info": [
           {
             "price": 0.6474,
-            "points": 39.8,
+            "points": 35.6,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 0.64725,
+            "points": 50.3,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 0.64708,
-            "points": 71.3,
+            "points": 67.1,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.64685,
-            "points": 94.7,
+            "points": 90.5,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.64667,
-            "points": 112.7,
+            "points": 108.5,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 0.6465,
-            "points": 129.8,
+            "points": 125.6,
             "touches": 2,
             "strength": "medium"
-          },
-          {
-            "price": 0.64612,
-            "points": 167.4,
-            "touches": 1,
-            "strength": "normal"
           }
         ],
-        "min_distance_points": 30.1,
-        "bars": 4041,
-        "asof": "2027-01-01 03:00:00+00:00",
-        "price": 0.64779
+        "min_distance_points": 28.5,
+        "bars": 4045,
+        "asof": "2027-01-01 19:00:00+00:00",
+        "price": 0.64775
       },
       "D1": {
         "status": "ok",
@@ -2011,8 +2011,8 @@
           0.60232,
           0.6019,
           0.60174,
-          0.60159,
-          0.60145
+          0.60163,
+          0.60148
         ],
         "R_info": [
           {
@@ -2044,25 +2044,25 @@
           {
             "price": 0.60174,
             "points": 306.0,
-            "touches": 5,
+            "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 0.60159,
-            "points": 321.0,
-            "touches": 5,
+            "price": 0.60163,
+            "points": 317.0,
+            "touches": 4,
             "strength": "strong"
           },
           {
-            "price": 0.60145,
-            "points": 335.0,
-            "touches": 5,
+            "price": 0.60148,
+            "points": 332.0,
+            "touches": 3,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 27.1,
-        "bars": 2761,
-        "asof": "2027-01-01 08:00:00+00:00",
+        "min_distance_points": 10.0,
+        "bars": 2780,
+        "asof": "2027-01-01 23:00:00+00:00",
         "price": 0.6048
       },
       "H1": {
@@ -2159,9 +2159,9 @@
             "strength": "normal"
           }
         ],
-        "min_distance_points": 31.2,
-        "bars": 16563,
-        "asof": "2027-01-01 07:00:00+00:00",
+        "min_distance_points": 24.5,
+        "bars": 16579,
+        "asof": "2027-01-01 23:00:00+00:00",
         "price": 0.6048
       },
       "H4": {
@@ -2185,37 +2185,37 @@
         "R_info": [
           {
             "price": 0.60547,
-            "points": 67.0,
+            "points": 159.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.60601,
-            "points": 121.0,
+            "points": 213.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.60652,
-            "points": 172.0,
+            "points": 264.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.6098,
-            "points": 500.0,
+            "points": 592.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.61134,
-            "points": 654.0,
+            "points": 746.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.61351,
-            "points": 871.0,
+            "points": 963.0,
             "touches": 1,
             "strength": "normal"
           }
@@ -2223,45 +2223,45 @@
         "S_info": [
           {
             "price": 0.60092,
-            "points": 388.0,
+            "points": 296.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.60009,
-            "points": 471.0,
+            "points": 379.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.59982,
-            "points": 498.0,
+            "points": 406.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.59958,
-            "points": 522.0,
+            "points": 430.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.5991,
-            "points": 570.0,
+            "points": 478.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 0.59854,
-            "points": 626.0,
+            "points": 534.0,
             "touches": 1,
             "strength": "normal"
           }
         ],
-        "min_distance_points": 42.1,
-        "bars": 4022,
-        "asof": "2027-01-01 03:00:00+00:00",
-        "price": 0.6048
+        "min_distance_points": 41.0,
+        "bars": 4026,
+        "asof": "2027-01-01 19:00:00+00:00",
+        "price": 0.60388
       },
       "D1": {
         "status": "ok",
@@ -2371,16 +2371,16 @@
           112.549,
           112.562,
           112.574,
-          112.587,
-          112.598
+          112.584,
+          112.594
         ],
         "S": [
-          112.464,
+          112.469,
+          112.459,
           112.442,
           112.425,
           112.406,
-          112.392,
-          112.381
+          112.392
         ],
         "R_info": [
           {
@@ -2404,27 +2404,33 @@
           {
             "price": 112.574,
             "points": 86.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 112.587,
-            "points": 99.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 112.598,
-            "points": 110.0,
             "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 112.584,
+            "points": 96.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 112.594,
+            "points": 106.0,
+            "touches": 5,
             "strength": "strong"
           }
         ],
         "S_info": [
           {
-            "price": 112.464,
-            "points": 24.0,
-            "touches": 6,
+            "price": 112.469,
+            "points": 19.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 112.459,
+            "points": 29.0,
+            "touches": 5,
             "strength": "strong"
           },
           {
@@ -2450,80 +2456,86 @@
             "points": 96.0,
             "touches": 3,
             "strength": "strong"
-          },
-          {
-            "price": 112.381,
-            "points": 107.0,
-            "touches": 3,
-            "strength": "strong"
           }
         ],
-        "min_distance_points": 20.9,
-        "bars": 2732,
-        "asof": "2027-01-01 08:00:00+00:00",
+        "min_distance_points": 10.0,
+        "bars": 2749,
+        "asof": "2027-01-01 22:00:00+00:00",
         "price": 112.488
       },
       "H1": {
         "status": "ok",
         "R": [
+          112.52,
           112.531,
+          112.545,
           112.56,
-          112.578,
-          112.598,
-          112.616,
-          112.638
+          112.574,
+          112.586
         ],
         "S": [
-          112.454,
+          112.469,
+          112.455,
+          112.443,
           112.42,
           112.404,
-          112.381,
-          112.365,
-          112.341
+          112.392
         ],
         "R_info": [
           {
+            "price": 112.52,
+            "points": 32.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 112.531,
             "points": 43.0,
-            "touches": 4,
-            "strength": "strong"
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 112.545,
+            "points": 57.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
             "price": 112.56,
             "points": 72.0,
-            "touches": 5,
+            "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 112.578,
-            "points": 90.0,
-            "touches": 7,
+            "price": 112.574,
+            "points": 86.0,
+            "touches": 4,
             "strength": "strong"
           },
           {
-            "price": 112.598,
-            "points": 110.0,
-            "touches": 7,
-            "strength": "strong"
-          },
-          {
-            "price": 112.616,
-            "points": 128.0,
-            "touches": 6,
-            "strength": "strong"
-          },
-          {
-            "price": 112.638,
-            "points": 150.0,
-            "touches": 9,
+            "price": 112.586,
+            "points": 98.0,
+            "touches": 4,
             "strength": "strong"
           }
         ],
         "S_info": [
           {
-            "price": 112.454,
-            "points": 34.0,
-            "touches": 7,
+            "price": 112.469,
+            "points": 19.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 112.455,
+            "points": 33.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 112.443,
+            "points": 45.0,
+            "touches": 4,
             "strength": "strong"
           },
           {
@@ -2535,31 +2547,19 @@
           {
             "price": 112.404,
             "points": 84.0,
-            "touches": 3,
-            "strength": "strong"
+            "touches": 2,
+            "strength": "medium"
           },
           {
-            "price": 112.381,
-            "points": 107.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 112.365,
-            "points": 123.0,
-            "touches": 6,
-            "strength": "strong"
-          },
-          {
-            "price": 112.341,
-            "points": 147.0,
-            "touches": 8,
-            "strength": "strong"
+            "price": 112.392,
+            "points": 96.0,
+            "touches": 2,
+            "strength": "medium"
           }
         ],
-        "min_distance_points": 33.1,
-        "bars": 16533,
-        "asof": "2027-01-01 07:00:00+00:00",
+        "min_distance_points": 17.5,
+        "bars": 16548,
+        "asof": "2027-01-01 22:00:00+00:00",
         "price": 112.488
       },
       "H4": {
@@ -2656,9 +2656,9 @@
             "strength": "normal"
           }
         ],
-        "min_distance_points": 59.2,
-        "bars": 4017,
-        "asof": "2027-01-01 03:00:00+00:00",
+        "min_distance_points": 58.6,
+        "bars": 4021,
+        "asof": "2027-01-01 19:00:00+00:00",
         "price": 112.488
       },
       "D1": {
@@ -2765,200 +2765,200 @@
       "M30": {
         "status": "ok",
         "R": [
-          186.381,
-          186.519,
-          186.611,
-          186.632,
-          186.669,
-          186.7
+          186.15,
+          186.181,
+          186.223,
+          186.25,
+          186.271,
+          186.313
         ],
         "S": [
-          186.294,
-          186.266,
-          186.244,
-          186.157,
-          186.125,
-          186.072
+          186.029,
+          185.982,
+          185.943,
+          185.916,
+          185.875,
+          185.805
         ],
         "R_info": [
           {
-            "price": 186.381,
-            "points": 45.0,
+            "price": 186.15,
+            "points": 66.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 186.181,
+            "points": 97.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 186.223,
+            "points": 139.0,
             "touches": 1,
             "strength": "normal"
           },
           {
-            "price": 186.519,
-            "points": 183.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 186.611,
-            "points": 275.0,
+            "price": 186.25,
+            "points": 166.0,
             "touches": 1,
             "strength": "normal"
           },
           {
-            "price": 186.632,
-            "points": 296.0,
-            "touches": 1,
-            "strength": "normal"
+            "price": 186.271,
+            "points": 187.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
-            "price": 186.669,
-            "points": 333.0,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
-            "price": 186.7,
-            "points": 364.0,
-            "touches": 1,
-            "strength": "normal"
+            "price": 186.313,
+            "points": 229.0,
+            "touches": 2,
+            "strength": "medium"
           }
         ],
         "S_info": [
           {
-            "price": 186.294,
-            "points": 42.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 186.266,
-            "points": 70.0,
+            "price": 186.029,
+            "points": 55.0,
             "touches": 2,
             "strength": "medium"
           },
           {
-            "price": 186.244,
-            "points": 92.0,
+            "price": 185.982,
+            "points": 102.0,
             "touches": 2,
             "strength": "medium"
           },
           {
-            "price": 186.157,
-            "points": 179.0,
+            "price": 185.943,
+            "points": 141.0,
             "touches": 1,
             "strength": "normal"
           },
           {
-            "price": 186.125,
-            "points": 211.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 186.072,
-            "points": 264.0,
+            "price": 185.916,
+            "points": 168.0,
             "touches": 1,
             "strength": "normal"
+          },
+          {
+            "price": 185.875,
+            "points": 209.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 185.805,
+            "points": 279.0,
+            "touches": 2,
+            "strength": "medium"
           }
         ],
-        "min_distance_points": 39.5,
-        "bars": 2722,
-        "asof": "2027-01-01 04:00:00+00:00",
-        "price": 186.336
+        "min_distance_points": 37.8,
+        "bars": 2723,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 186.084
       },
       "H1": {
         "status": "ok",
         "R": [
-          186.439,
-          186.494,
-          186.524,
-          186.626,
-          186.659,
-          186.7
+          186.15,
+          186.195,
+          186.238,
+          186.313,
+          186.353,
+          186.439
         ],
         "S": [
-          186.266,
-          186.234,
-          186.189,
-          186.157,
-          186.12,
-          186.072
+          186.012,
+          185.982,
+          185.943,
+          185.876,
+          185.806,
+          185.764
         ],
         "R_info": [
           {
-            "price": 186.439,
-            "points": 103.0,
+            "price": 186.15,
+            "points": 66.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 186.195,
+            "points": 111.0,
             "touches": 2,
             "strength": "medium"
           },
           {
-            "price": 186.494,
-            "points": 158.0,
+            "price": 186.238,
+            "points": 154.0,
             "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 186.524,
-            "points": 188.0,
-            "touches": 3,
-            "strength": "strong"
+            "price": 186.313,
+            "points": 229.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
-            "price": 186.626,
-            "points": 290.0,
+            "price": 186.353,
+            "points": 269.0,
             "touches": 4,
             "strength": "strong"
           },
           {
-            "price": 186.659,
-            "points": 323.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 186.7,
-            "points": 364.0,
+            "price": 186.439,
+            "points": 355.0,
             "touches": 2,
             "strength": "medium"
           }
         ],
         "S_info": [
           {
-            "price": 186.266,
-            "points": 70.0,
-            "touches": 4,
+            "price": 186.012,
+            "points": 72.0,
+            "touches": 5,
             "strength": "strong"
           },
           {
-            "price": 186.234,
+            "price": 185.982,
             "points": 102.0,
             "touches": 4,
             "strength": "strong"
           },
           {
-            "price": 186.189,
-            "points": 147.0,
+            "price": 185.943,
+            "points": 141.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 185.876,
+            "points": 208.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 185.806,
+            "points": 278.0,
             "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 186.157,
-            "points": 179.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 186.12,
-            "points": 216.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 186.072,
-            "points": 264.0,
-            "touches": 1,
-            "strength": "normal"
+            "price": 185.764,
+            "points": 320.0,
+            "touches": 2,
+            "strength": "medium"
           }
         ],
-        "min_distance_points": 59.1,
-        "bars": 16520,
-        "asof": "2027-01-01 04:00:00+00:00",
-        "price": 186.336
+        "min_distance_points": 58.3,
+        "bars": 16521,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 186.084
       },
       "H4": {
         "status": "ok",
@@ -3163,200 +3163,200 @@
       "M30": {
         "status": "ok",
         "R": [
+          1.62748,
           1.62799,
           1.62817,
           1.6285,
-          1.6287,
-          1.62899,
-          1.62928
+          1.6286,
+          1.6287
         ],
         "S": [
+          1.62722,
           1.62682,
           1.62665,
           1.62622,
           1.62601,
-          1.62563,
-          1.62357
+          1.62563
         ],
         "R_info": [
           {
+            "price": 1.62748,
+            "points": 14.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
             "price": 1.62799,
-            "points": 69.0,
+            "points": 65.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.62817,
-            "points": 87.0,
+            "points": 83.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.6285,
-            "points": 120.0,
-            "touches": 2,
-            "strength": "medium"
+            "points": 116.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.6286,
+            "points": 126.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 1.6287,
-            "points": 140.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.62899,
-            "points": 169.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 1.62928,
-            "points": 198.0,
-            "touches": 2,
-            "strength": "medium"
+            "points": 136.0,
+            "touches": 1,
+            "strength": "normal"
           }
         ],
         "S_info": [
           {
+            "price": 1.62722,
+            "points": 12.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 1.62682,
-            "points": 48.0,
+            "points": 52.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.62665,
-            "points": 65.0,
-            "touches": 2,
-            "strength": "medium"
+            "points": 69.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 1.62622,
-            "points": 108.0,
+            "points": 112.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.62601,
-            "points": 129.0,
+            "points": 133.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.62563,
-            "points": 167.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.62357,
-            "points": 373.0,
-            "touches": 2,
-            "strength": "medium"
+            "points": 171.0,
+            "touches": 1,
+            "strength": "normal"
           }
         ],
-        "min_distance_points": 32.4,
-        "bars": 2749,
-        "asof": "2027-01-01 08:00:00+00:00",
-        "price": 1.6273
+        "min_distance_points": 10.0,
+        "bars": 2769,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 1.62734
       },
       "H1": {
         "status": "ok",
         "R": [
-          1.62777,
-          1.62804,
+          1.62764,
+          1.62781,
+          1.62796,
           1.62827,
-          1.62852,
-          1.62898,
-          1.62922
+          1.62845,
+          1.6286
         ],
         "S": [
-          1.62681,
-          1.62658,
+          1.62694,
+          1.62675,
+          1.6266,
+          1.6264,
           1.62623,
-          1.62596,
-          1.62573,
-          1.6255
+          1.62605
         ],
         "R_info": [
           {
-            "price": 1.62777,
-            "points": 47.0,
-            "touches": 13,
+            "price": 1.62764,
+            "points": 30.0,
+            "touches": 9,
             "strength": "strong"
           },
           {
-            "price": 1.62804,
-            "points": 74.0,
+            "price": 1.62781,
+            "points": 47.0,
+            "touches": 8,
+            "strength": "strong"
+          },
+          {
+            "price": 1.62796,
+            "points": 62.0,
             "touches": 9,
             "strength": "strong"
           },
           {
             "price": 1.62827,
-            "points": 97.0,
-            "touches": 8,
+            "points": 93.0,
+            "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 1.62852,
-            "points": 122.0,
-            "touches": 10,
-            "strength": "strong"
-          },
-          {
-            "price": 1.62898,
-            "points": 168.0,
+            "price": 1.62845,
+            "points": 111.0,
             "touches": 5,
             "strength": "strong"
           },
           {
-            "price": 1.62922,
-            "points": 192.0,
-            "touches": 12,
+            "price": 1.6286,
+            "points": 126.0,
+            "touches": 7,
             "strength": "strong"
           }
         ],
         "S_info": [
           {
-            "price": 1.62681,
-            "points": 49.0,
-            "touches": 12,
+            "price": 1.62694,
+            "points": 40.0,
+            "touches": 5,
             "strength": "strong"
           },
           {
-            "price": 1.62658,
-            "points": 72.0,
-            "touches": 13,
+            "price": 1.62675,
+            "points": 59.0,
+            "touches": 9,
             "strength": "strong"
+          },
+          {
+            "price": 1.6266,
+            "points": 74.0,
+            "touches": 9,
+            "strength": "strong"
+          },
+          {
+            "price": 1.6264,
+            "points": 94.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
             "price": 1.62623,
-            "points": 107.0,
-            "touches": 10,
+            "points": 111.0,
+            "touches": 5,
             "strength": "strong"
           },
           {
-            "price": 1.62596,
-            "points": 134.0,
-            "touches": 8,
-            "strength": "strong"
-          },
-          {
-            "price": 1.62573,
-            "points": 157.0,
-            "touches": 11,
-            "strength": "strong"
-          },
-          {
-            "price": 1.6255,
-            "points": 180.0,
-            "touches": 13,
+            "price": 1.62605,
+            "points": 129.0,
+            "touches": 6,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 46.1,
-        "bars": 16554,
-        "asof": "2027-01-01 07:00:00+00:00",
-        "price": 1.6273
+        "min_distance_points": 30.0,
+        "bars": 16569,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 1.62734
       },
       "H4": {
         "status": "ok",
@@ -3379,37 +3379,37 @@
         "R_info": [
           {
             "price": 1.62827,
-            "points": 97.0,
+            "points": 93.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.6287,
-            "points": 140.0,
+            "points": 136.0,
             "touches": 5,
             "strength": "strong"
           },
           {
             "price": 1.62911,
-            "points": 181.0,
+            "points": 177.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.63019,
-            "points": 289.0,
+            "points": 285.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.6307,
-            "points": 340.0,
+            "points": 336.0,
             "touches": 6,
             "strength": "strong"
           },
           {
             "price": 1.63135,
-            "points": 405.0,
+            "points": 401.0,
             "touches": 3,
             "strength": "strong"
           }
@@ -3417,45 +3417,45 @@
         "S_info": [
           {
             "price": 1.6264,
-            "points": 90.0,
+            "points": 94.0,
             "touches": 8,
             "strength": "strong"
           },
           {
             "price": 1.62573,
-            "points": 157.0,
+            "points": 161.0,
             "touches": 5,
             "strength": "strong"
           },
           {
             "price": 1.62532,
-            "points": 198.0,
+            "points": 202.0,
             "touches": 7,
             "strength": "strong"
           },
           {
             "price": 1.62463,
-            "points": 267.0,
+            "points": 271.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.62423,
-            "points": 307.0,
+            "points": 311.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.62286,
-            "points": 444.0,
+            "points": 448.0,
             "touches": 4,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 82.4,
-        "bars": 4021,
-        "asof": "2027-01-01 03:00:00+00:00",
-        "price": 1.6273
+        "min_distance_points": 80.1,
+        "bars": 4025,
+        "asof": "2027-01-01 19:00:00+00:00",
+        "price": 1.62734
       },
       "D1": {
         "status": "ok",
@@ -3561,12 +3561,12 @@
       "M30": {
         "status": "ok",
         "R": [
+          1.52471,
           1.52528,
           1.5256,
           1.528,
           1.52891,
-          1.53023,
-          1.53151
+          1.53023
         ],
         "S": [
           1.5241,
@@ -3575,165 +3575,165 @@
         ],
         "R_info": [
           {
+            "price": 1.52471,
+            "points": 44.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 1.52528,
-            "points": 78.0,
+            "points": 101.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.5256,
-            "points": 110.0,
+            "points": 133.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.528,
-            "points": 350.0,
+            "points": 373.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.52891,
-            "points": 441.0,
+            "points": 464.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.53023,
-            "points": 573.0,
+            "points": 596.0,
             "touches": 2,
             "strength": "medium"
-          },
-          {
-            "price": 1.53151,
-            "points": 701.0,
-            "touches": 1,
-            "strength": "normal"
           }
         ],
         "S_info": [
           {
             "price": 1.5241,
-            "points": 40.0,
+            "points": 17.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.52318,
-            "points": 132.0,
+            "points": 109.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.52278,
-            "points": 172.0,
+            "points": 149.0,
             "touches": 1,
             "strength": "normal"
           }
         ],
-        "min_distance_points": 30.1,
-        "bars": 2755,
-        "asof": "2027-01-01 08:00:00+00:00",
-        "price": 1.5245
+        "min_distance_points": 10.0,
+        "bars": 2773,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 1.52427
       },
       "H1": {
         "status": "ok",
         "R": [
+          1.52471,
           1.5256,
           1.53023,
           1.53237,
           1.5327,
-          1.53314,
-          1.53462
+          1.53314
         ],
         "S": [
-          1.5241,
           1.52278,
           1.51508,
           1.51415,
           1.51379,
-          1.51321
+          1.51321,
+          1.51281
         ],
         "R_info": [
           {
+            "price": 1.52471,
+            "points": 44.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 1.5256,
-            "points": 110.0,
+            "points": 133.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.53023,
-            "points": 573.0,
+            "points": 596.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.53237,
-            "points": 787.0,
+            "points": 810.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.5327,
-            "points": 820.0,
+            "points": 843.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.53314,
-            "points": 864.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.53462,
-            "points": 1012.0,
+            "points": 887.0,
             "touches": 2,
             "strength": "medium"
           }
         ],
         "S_info": [
           {
-            "price": 1.5241,
-            "points": 40.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
             "price": 1.52278,
-            "points": 172.0,
+            "points": 149.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.51508,
-            "points": 942.0,
+            "points": 919.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.51415,
-            "points": 1035.0,
+            "points": 1012.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.51379,
-            "points": 1071.0,
+            "points": 1048.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.51321,
-            "points": 1129.0,
+            "points": 1106.0,
             "touches": 1,
             "strength": "normal"
+          },
+          {
+            "price": 1.51281,
+            "points": 1146.0,
+            "touches": 2,
+            "strength": "medium"
           }
         ],
-        "min_distance_points": 36.0,
-        "bars": 16558,
-        "asof": "2027-01-01 07:00:00+00:00",
-        "price": 1.5245
+        "min_distance_points": 23.4,
+        "bars": 16573,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 1.52427
       },
       "H4": {
         "status": "ok",
@@ -3756,37 +3756,37 @@
         "R_info": [
           {
             "price": 1.53314,
-            "points": 864.0,
+            "points": 887.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.53484,
-            "points": 1034.0,
+            "points": 1057.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.53636,
-            "points": 1186.0,
+            "points": 1209.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.53676,
-            "points": 1226.0,
+            "points": 1249.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.53746,
-            "points": 1296.0,
+            "points": 1319.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.54396,
-            "points": 1946.0,
+            "points": 1969.0,
             "touches": 1,
             "strength": "normal"
           }
@@ -3794,45 +3794,45 @@
         "S_info": [
           {
             "price": 1.52278,
-            "points": 172.0,
+            "points": 149.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.51219,
-            "points": 1231.0,
+            "points": 1208.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.5099,
-            "points": 1460.0,
+            "points": 1437.0,
             "touches": 4,
             "strength": "strong"
           },
           {
             "price": 1.50919,
-            "points": 1531.0,
+            "points": 1508.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.50766,
-            "points": 1684.0,
+            "points": 1661.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.50735,
-            "points": 1715.0,
+            "points": 1692.0,
             "touches": 1,
             "strength": "normal"
           }
         ],
-        "min_distance_points": 62.2,
-        "bars": 4023,
-        "asof": "2027-01-01 03:00:00+00:00",
-        "price": 1.5245
+        "min_distance_points": 60.5,
+        "bars": 4027,
+        "asof": "2027-01-01 19:00:00+00:00",
+        "price": 1.52427
       },
       "D1": {
         "status": "ok",
@@ -4384,8 +4384,8 @@
         ],
         "S_info": [],
         "min_distance_points": 10.0,
-        "bars": 2722,
-        "asof": "2027-01-01 04:00:00+00:00",
+        "bars": 2723,
+        "asof": "2027-01-01 22:00:00+00:00",
         "price": 0.83152
       },
       "H1": {
@@ -4483,8 +4483,8 @@
           }
         ],
         "min_distance_points": 11.1,
-        "bars": 16540,
-        "asof": "2027-01-01 04:00:00+00:00",
+        "bars": 16541,
+        "asof": "2027-01-01 22:00:00+00:00",
         "price": 0.83152
       },
       "H4": {
@@ -4690,179 +4690,165 @@
       "M30": {
         "status": "ok",
         "R": [
+          171.786,
           172.07,
           172.143,
           172.176,
           172.236,
-          172.26,
-          172.419
+          172.26
         ],
         "S": [
-          171.668,
-          171.545,
           171.502
         ],
         "R_info": [
           {
+            "price": 171.786,
+            "points": 232.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 172.07,
-            "points": 284.0,
+            "points": 516.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 172.143,
-            "points": 357.0,
+            "points": 589.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 172.176,
-            "points": 390.0,
+            "points": 622.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 172.236,
-            "points": 450.0,
+            "points": 682.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 172.26,
-            "points": 474.0,
+            "points": 706.0,
             "touches": 1,
             "strength": "normal"
-          },
-          {
-            "price": 172.419,
-            "points": 633.0,
-            "touches": 2,
-            "strength": "medium"
           }
         ],
         "S_info": [
           {
-            "price": 171.668,
-            "points": 118.0,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
-            "price": 171.545,
-            "points": 241.0,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
             "price": 171.502,
-            "points": 284.0,
+            "points": 52.0,
             "touches": 1,
             "strength": "normal"
           }
         ],
         "min_distance_points": 30.3,
-        "bars": 2749,
-        "asof": "2027-01-01 04:00:00+00:00",
-        "price": 171.786
+        "bars": 2750,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 171.554
       },
       "H1": {
         "status": "ok",
         "R": [
-          171.871,
-          171.899,
-          171.944,
-          171.983,
-          172.02,
-          172.081
+          171.613,
+          171.641,
+          171.708,
+          171.751,
+          171.778,
+          171.798
         ],
         "S": [
-          171.735,
-          171.692,
-          171.671,
-          171.64,
-          171.618,
-          171.598
+          171.512,
+          171.472,
+          171.45,
+          171.414,
+          171.394,
+          171.367
         ],
         "R_info": [
           {
-            "price": 171.871,
-            "points": 85.0,
+            "price": 171.613,
+            "points": 59.0,
             "touches": 1,
             "strength": "normal"
           },
           {
-            "price": 171.899,
-            "points": 113.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 171.944,
-            "points": 158.0,
+            "price": 171.641,
+            "points": 87.0,
             "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 171.983,
-            "points": 197.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 172.02,
-            "points": 234.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 172.081,
-            "points": 295.0,
-            "touches": 1,
-            "strength": "normal"
-          }
-        ],
-        "S_info": [
-          {
-            "price": 171.735,
-            "points": 51.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 171.692,
-            "points": 94.0,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
-            "price": 171.671,
-            "points": 115.0,
+            "price": 171.708,
+            "points": 154.0,
             "touches": 2,
             "strength": "medium"
           },
           {
-            "price": 171.64,
-            "points": 146.0,
-            "touches": 1,
-            "strength": "normal"
+            "price": 171.751,
+            "points": 197.0,
+            "touches": 3,
+            "strength": "strong"
           },
           {
-            "price": 171.618,
-            "points": 168.0,
-            "touches": 1,
-            "strength": "normal"
+            "price": 171.778,
+            "points": 224.0,
+            "touches": 7,
+            "strength": "strong"
           },
           {
-            "price": 171.598,
-            "points": 188.0,
-            "touches": 1,
-            "strength": "normal"
+            "price": 171.798,
+            "points": 244.0,
+            "touches": 7,
+            "strength": "strong"
+          }
+        ],
+        "S_info": [
+          {
+            "price": 171.512,
+            "points": 42.0,
+            "touches": 8,
+            "strength": "strong"
+          },
+          {
+            "price": 171.472,
+            "points": 82.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 171.45,
+            "points": 104.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 171.414,
+            "points": 140.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 171.394,
+            "points": 160.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 171.367,
+            "points": 187.0,
+            "touches": 6,
+            "strength": "strong"
           }
         ],
         "min_distance_points": 40.6,
-        "bars": 16539,
-        "asof": "2027-01-01 04:00:00+00:00",
-        "price": 171.786
+        "bars": 16540,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 171.554
       },
       "H4": {
         "status": "ok",
@@ -5067,200 +5053,200 @@
       "M30": {
         "status": "ok",
         "R": [
+          1.9821,
           1.9823,
           1.9826,
           1.98319,
-          1.98354,
-          1.98393,
-          1.98411
+          1.98333,
+          1.98354
         ],
         "S": [
+          1.98174,
           1.9815,
           1.98128,
           1.98056,
-          1.98029,
-          1.97995,
-          1.97941
+          1.98045,
+          1.98029
         ],
         "R_info": [
           {
+            "price": 1.9821,
+            "points": 26.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 1.9823,
-            "points": 40.0,
+            "points": 46.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.9826,
-            "points": 70.0,
+            "points": 76.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.98319,
-            "points": 129.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.98354,
-            "points": 164.0,
+            "points": 135.0,
             "touches": 1,
             "strength": "normal"
           },
           {
-            "price": 1.98393,
-            "points": 203.0,
-            "touches": 2,
-            "strength": "medium"
+            "price": 1.98333,
+            "points": 149.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
-            "price": 1.98411,
-            "points": 221.0,
-            "touches": 3,
-            "strength": "strong"
+            "price": 1.98354,
+            "points": 170.0,
+            "touches": 1,
+            "strength": "normal"
           }
         ],
         "S_info": [
           {
+            "price": 1.98174,
+            "points": 10.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
             "price": 1.9815,
-            "points": 40.0,
+            "points": 34.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.98128,
-            "points": 62.0,
-            "touches": 2,
-            "strength": "medium"
+            "points": 56.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 1.98056,
-            "points": 134.0,
-            "touches": 2,
-            "strength": "medium"
+            "points": 128.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.98045,
+            "points": 139.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 1.98029,
-            "points": 161.0,
+            "points": 155.0,
             "touches": 3,
             "strength": "strong"
-          },
-          {
-            "price": 1.97995,
-            "points": 195.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.97941,
-            "points": 249.0,
-            "touches": 2,
-            "strength": "medium"
           }
         ],
-        "min_distance_points": 32.5,
-        "bars": 2751,
-        "asof": "2027-01-01 08:00:00+00:00",
-        "price": 1.9819
+        "min_distance_points": 10.0,
+        "bars": 2769,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 1.98184
       },
       "H1": {
         "status": "ok",
         "R": [
+          1.98226,
           1.98276,
           1.98307,
-          1.98332,
-          1.98364,
-          1.98392,
-          1.9845
+          1.98326,
+          1.98345,
+          1.98364
         ],
         "S": [
-          1.98136,
-          1.9811,
+          1.98143,
+          1.98117,
+          1.98099,
           1.98079,
           1.98052,
-          1.98022,
-          1.97995
+          1.98022
         ],
         "R_info": [
           {
+            "price": 1.98226,
+            "points": 42.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
             "price": 1.98276,
-            "points": 86.0,
+            "points": 92.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.98307,
-            "points": 117.0,
+            "points": 123.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 1.98326,
+            "points": 142.0,
+            "touches": 6,
+            "strength": "strong"
+          },
+          {
+            "price": 1.98345,
+            "points": 161.0,
             "touches": 5,
             "strength": "strong"
           },
           {
-            "price": 1.98332,
-            "points": 142.0,
-            "touches": 9,
-            "strength": "strong"
-          },
-          {
             "price": 1.98364,
-            "points": 174.0,
-            "touches": 7,
+            "points": 180.0,
+            "touches": 4,
             "strength": "strong"
-          },
-          {
-            "price": 1.98392,
-            "points": 202.0,
-            "touches": 7,
-            "strength": "strong"
-          },
-          {
-            "price": 1.9845,
-            "points": 260.0,
-            "touches": 2,
-            "strength": "medium"
           }
         ],
         "S_info": [
           {
-            "price": 1.98136,
-            "points": 54.0,
-            "touches": 7,
+            "price": 1.98143,
+            "points": 41.0,
+            "touches": 4,
             "strength": "strong"
           },
           {
-            "price": 1.9811,
-            "points": 80.0,
-            "touches": 10,
+            "price": 1.98117,
+            "points": 67.0,
+            "touches": 5,
+            "strength": "strong"
+          },
+          {
+            "price": 1.98099,
+            "points": 85.0,
+            "touches": 8,
             "strength": "strong"
           },
           {
             "price": 1.98079,
-            "points": 111.0,
-            "touches": 7,
+            "points": 105.0,
+            "touches": 5,
             "strength": "strong"
           },
           {
             "price": 1.98052,
-            "points": 138.0,
+            "points": 132.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.98022,
-            "points": 168.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 1.97995,
-            "points": 195.0,
-            "touches": 7,
-            "strength": "strong"
+            "points": 162.0,
+            "touches": 2,
+            "strength": "medium"
           }
         ],
-        "min_distance_points": 51.0,
-        "bars": 16557,
-        "asof": "2027-01-01 07:00:00+00:00",
-        "price": 1.9819
+        "min_distance_points": 35.0,
+        "bars": 16572,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 1.98184
       },
       "H4": {
         "status": "ok",
@@ -5283,83 +5269,83 @@
         "R_info": [
           {
             "price": 1.98326,
-            "points": 136.0,
+            "points": 142.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.98392,
-            "points": 202.0,
+            "points": 208.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.98557,
-            "points": 367.0,
+            "points": 373.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.9866,
-            "points": 470.0,
+            "points": 476.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.98741,
-            "points": 551.0,
+            "points": 557.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.98882,
-            "points": 692.0,
-            "touches": 3,
-            "strength": "strong"
+            "points": 698.0,
+            "touches": 2,
+            "strength": "medium"
           }
         ],
         "S_info": [
           {
             "price": 1.98089,
-            "points": 101.0,
+            "points": 95.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.98014,
-            "points": 176.0,
+            "points": 170.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.97863,
-            "points": 327.0,
+            "points": 321.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.97781,
-            "points": 409.0,
+            "points": 403.0,
             "touches": 4,
             "strength": "strong"
           },
           {
             "price": 1.97719,
-            "points": 471.0,
-            "touches": 3,
-            "strength": "strong"
+            "points": 465.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
             "price": 1.97671,
-            "points": 519.0,
-            "touches": 3,
-            "strength": "strong"
+            "points": 513.0,
+            "touches": 2,
+            "strength": "medium"
           }
         ],
-        "min_distance_points": 94.4,
-        "bars": 4023,
-        "asof": "2027-01-01 03:00:00+00:00",
-        "price": 1.9819
+        "min_distance_points": 87.3,
+        "bars": 4027,
+        "asof": "2027-01-01 19:00:00+00:00",
+        "price": 1.98184
       },
       "D1": {
         "status": "ok",
@@ -5473,157 +5459,157 @@
           1.06315
         ],
         "S": [
-          1.05441
+          1.05374
         ],
         "R_info": [
           {
             "price": 1.06045,
-            "points": 525.9,
+            "points": 603.8,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.0609,
-            "points": 570.9,
+            "points": 648.8,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.06123,
-            "points": 604.7,
+            "points": 682.6,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.06135,
-            "points": 616.0,
+            "points": 693.8,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.06247,
-            "points": 728.7,
+            "points": 806.6,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.06315,
-            "points": 796.5,
+            "points": 874.4,
             "touches": 1,
             "strength": "normal"
           }
         ],
         "S_info": [
           {
-            "price": 1.05441,
-            "points": 77.9,
+            "price": 1.05374,
+            "points": 66.7,
             "touches": 1,
             "strength": "normal"
           }
         ],
-        "min_distance_points": 16.7,
-        "bars": 2715,
-        "asof": "2027-01-01 04:00:00+00:00",
-        "price": 1.05519
+        "min_distance_points": 15.3,
+        "bars": 2716,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 1.05441
       },
       "H1": {
         "status": "ok",
         "R": [
+          1.05474,
+          1.05485,
+          1.0553,
           1.05574,
           1.05585,
-          1.05597,
-          1.05619,
-          1.05708,
-          1.05719
+          1.05597
         ],
         "S": [
-          1.05496,
-          1.05485,
-          1.05452,
           1.05374,
           1.05363,
-          1.05352
+          1.05352,
+          1.05341,
+          1.05307,
+          1.05296
         ],
         "R_info": [
           {
-            "price": 1.05574,
-            "points": 55.7,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
-            "price": 1.05585,
-            "points": 66.8,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
-            "price": 1.05597,
-            "points": 78.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.05619,
-            "points": 100.3,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
-            "price": 1.05708,
-            "points": 189.6,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.05719,
-            "points": 200.8,
-            "touches": 1,
-            "strength": "normal"
-          }
-        ],
-        "S_info": [
-          {
-            "price": 1.05496,
-            "points": 22.3,
+            "price": 1.05474,
+            "points": 33.4,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.05485,
-            "points": 33.4,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.05452,
-            "points": 66.8,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.05374,
-            "points": 144.6,
+            "points": 44.5,
             "touches": 1,
             "strength": "normal"
           },
           {
+            "price": 1.0553,
+            "points": 89.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.05574,
+            "points": 133.6,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.05585,
+            "points": 144.7,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.05597,
+            "points": 155.9,
+            "touches": 2,
+            "strength": "medium"
+          }
+        ],
+        "S_info": [
+          {
+            "price": 1.05374,
+            "points": 66.7,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
             "price": 1.05363,
-            "points": 155.7,
+            "points": 77.8,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.05352,
-            "points": 166.7,
+            "points": 88.9,
             "touches": 2,
             "strength": "medium"
+          },
+          {
+            "price": 1.05341,
+            "points": 100.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.05307,
+            "points": 133.2,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.05296,
+            "points": 144.3,
+            "touches": 1,
+            "strength": "normal"
           }
         ],
         "min_distance_points": 21.1,
-        "bars": 16515,
-        "asof": "2027-01-01 04:00:00+00:00",
-        "price": 1.05519
+        "bars": 16516,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 1.05441
       },
       "H4": {
         "status": "ok",
@@ -5836,291 +5822,291 @@
           1.95939
         ],
         "S": [
+          1.95731,
+          1.95718,
           1.957,
           1.95678,
           1.95662,
-          1.95646,
-          1.95611,
-          1.95587
+          1.95646
         ],
         "R_info": [
           {
             "price": 1.95775,
-            "points": 34.0,
+            "points": 19.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.95802,
-            "points": 61.0,
+            "points": 46.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.95864,
-            "points": 123.0,
+            "points": 108.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.95884,
-            "points": 143.0,
+            "points": 128.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.95907,
-            "points": 166.0,
+            "points": 151.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.95939,
-            "points": 198.0,
+            "points": 183.0,
             "touches": 1,
             "strength": "normal"
           }
         ],
         "S_info": [
           {
-            "price": 1.957,
-            "points": 41.0,
+            "price": 1.95731,
+            "points": 25.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.95718,
+            "points": 38.0,
             "touches": 2,
             "strength": "medium"
           },
           {
+            "price": 1.957,
+            "points": 56.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 1.95678,
-            "points": 63.0,
+            "points": 78.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.95662,
-            "points": 79.0,
-            "touches": 3,
-            "strength": "strong"
+            "points": 94.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
             "price": 1.95646,
-            "points": 95.0,
+            "points": 110.0,
             "touches": 1,
             "strength": "normal"
-          },
-          {
-            "price": 1.95611,
-            "points": 130.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.95587,
-            "points": 154.0,
-            "touches": 2,
-            "strength": "medium"
           }
         ],
-        "min_distance_points": 31.4,
-        "bars": 2762,
-        "asof": "2027-01-01 08:00:00+00:00",
-        "price": 1.95741
+        "min_distance_points": 10.0,
+        "bars": 2778,
+        "asof": "2027-01-01 23:00:00+00:00",
+        "price": 1.95756
       },
       "H1": {
         "status": "ok",
         "R": [
           1.95791,
-          1.95822,
+          1.95809,
+          1.95838,
           1.95853,
           1.95898,
-          1.95931,
-          1.95963
+          1.95915
         ],
         "S": [
+          1.95727,
+          1.95706,
           1.95686,
           1.95662,
           1.95624,
-          1.95596,
-          1.95568,
-          1.95541
+          1.95606
         ],
         "R_info": [
           {
             "price": 1.95791,
-            "points": 50.0,
-            "touches": 6,
+            "points": 35.0,
+            "touches": 4,
             "strength": "strong"
           },
           {
-            "price": 1.95822,
-            "points": 81.0,
-            "touches": 6,
+            "price": 1.95809,
+            "points": 53.0,
+            "touches": 4,
             "strength": "strong"
           },
           {
-            "price": 1.95853,
-            "points": 112.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 1.95898,
-            "points": 157.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 1.95931,
-            "points": 190.0,
+            "price": 1.95838,
+            "points": 82.0,
             "touches": 2,
             "strength": "medium"
           },
           {
-            "price": 1.95963,
-            "points": 222.0,
+            "price": 1.95853,
+            "points": 97.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 1.95898,
+            "points": 142.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 1.95915,
+            "points": 159.0,
             "touches": 2,
             "strength": "medium"
           }
         ],
         "S_info": [
           {
-            "price": 1.95686,
-            "points": 55.0,
-            "touches": 4,
+            "price": 1.95727,
+            "points": 29.0,
+            "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 1.95662,
-            "points": 79.0,
+            "price": 1.95706,
+            "points": 50.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 1.95686,
+            "points": 70.0,
             "touches": 2,
             "strength": "medium"
           },
           {
+            "price": 1.95662,
+            "points": 94.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 1.95624,
-            "points": 117.0,
+            "points": 132.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 1.95606,
+            "points": 150.0,
             "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 1.95596,
-            "points": 145.0,
-            "touches": 9,
-            "strength": "strong"
-          },
-          {
-            "price": 1.95568,
-            "points": 173.0,
-            "touches": 7,
-            "strength": "strong"
-          },
-          {
-            "price": 1.95541,
-            "points": 200.0,
-            "touches": 3,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 49.2,
-        "bars": 16596,
-        "asof": "2027-01-01 07:00:00+00:00",
-        "price": 1.95741
+        "min_distance_points": 28.3,
+        "bars": 16612,
+        "asof": "2027-01-01 23:00:00+00:00",
+        "price": 1.95756
       },
       "H4": {
         "status": "ok",
         "R": [
           1.95838,
           1.95997,
-          1.96056,
+          1.96038,
           1.96117,
           1.96318,
           1.96427
         ],
         "S": [
           1.95606,
+          1.95565,
           1.95476,
           1.95355,
           1.953,
-          1.95195,
-          1.95059
+          1.95261
         ],
         "R_info": [
           {
             "price": 1.95838,
-            "points": 97.0,
+            "points": 82.0,
             "touches": 5,
             "strength": "strong"
           },
           {
             "price": 1.95997,
-            "points": 256.0,
-            "touches": 2,
-            "strength": "medium"
+            "points": 241.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
-            "price": 1.96056,
-            "points": 315.0,
+            "price": 1.96038,
+            "points": 282.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.96117,
-            "points": 376.0,
+            "points": 361.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.96318,
-            "points": 577.0,
+            "points": 562.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.96427,
-            "points": 686.0,
-            "touches": 4,
+            "points": 671.0,
+            "touches": 3,
             "strength": "strong"
           }
         ],
         "S_info": [
           {
             "price": 1.95606,
-            "points": 135.0,
-            "touches": 3,
-            "strength": "strong"
+            "points": 150.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 1.95565,
+            "points": 191.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
             "price": 1.95476,
-            "points": 265.0,
+            "points": 280.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.95355,
-            "points": 386.0,
+            "points": 401.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.953,
-            "points": 441.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.95195,
-            "points": 546.0,
+            "points": 456.0,
             "touches": 1,
             "strength": "normal"
           },
           {
-            "price": 1.95059,
-            "points": 682.0,
-            "touches": 4,
-            "strength": "strong"
+            "price": 1.95261,
+            "points": 495.0,
+            "touches": 1,
+            "strength": "normal"
           }
         ],
-        "min_distance_points": 88.5,
-        "bars": 4032,
-        "asof": "2027-01-01 03:00:00+00:00",
-        "price": 1.95741
+        "min_distance_points": 79.4,
+        "bars": 4036,
+        "asof": "2027-01-01 19:00:00+00:00",
+        "price": 1.95756
       },
       "D1": {
         "status": "ok",
@@ -6226,26 +6212,38 @@
       "M30": {
         "status": "ok",
         "R": [
+          1.83352,
           1.83389,
+          1.83401,
           1.83437,
           1.83497,
-          1.83513,
-          1.83529,
-          1.83545
+          1.83508
         ],
         "S": [
+          1.8333,
+          1.8332,
           1.83291,
           1.83259,
           1.83232,
-          1.83211,
-          1.83196,
-          1.83178
+          1.83211
         ],
         "R_info": [
           {
+            "price": 1.83352,
+            "points": 11.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 1.83389,
             "points": 48.0,
-            "touches": 6,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 1.83401,
+            "points": 60.0,
+            "touches": 5,
             "strength": "strong"
           },
           {
@@ -6257,29 +6255,29 @@
           {
             "price": 1.83497,
             "points": 156.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
           },
           {
-            "price": 1.83513,
-            "points": 172.0,
+            "price": 1.83508,
+            "points": 167.0,
             "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 1.83529,
-            "points": 188.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 1.83545,
-            "points": 204.0,
-            "touches": 4,
             "strength": "strong"
           }
         ],
         "S_info": [
+          {
+            "price": 1.8333,
+            "points": 11.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.8332,
+            "points": 21.0,
+            "touches": 1,
+            "strength": "normal"
+          },
           {
             "price": 1.83291,
             "points": 50.0,
@@ -6301,25 +6299,13 @@
           {
             "price": 1.83211,
             "points": 130.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 1.83196,
-            "points": 145.0,
             "touches": 2,
             "strength": "medium"
-          },
-          {
-            "price": 1.83178,
-            "points": 163.0,
-            "touches": 3,
-            "strength": "strong"
           }
         ],
-        "min_distance_points": 28.8,
-        "bars": 2763,
-        "asof": "2027-01-01 08:00:00+00:00",
+        "min_distance_points": 10.0,
+        "bars": 2779,
+        "asof": "2027-01-01 23:00:00+00:00",
         "price": 1.83341
       },
       "H1": {
@@ -6329,16 +6315,16 @@
           1.83433,
           1.83462,
           1.83497,
-          1.83529,
-          1.83555
+          1.83515,
+          1.83529
         ],
         "S": [
+          1.83316,
+          1.83305,
           1.83285,
-          1.83261,
-          1.83232,
-          1.83212,
-          1.83187,
-          1.83158
+          1.83271,
+          1.83259,
+          1.83232
         ],
         "R_info": [
           {
@@ -6362,63 +6348,63 @@
           {
             "price": 1.83497,
             "points": 156.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.83515,
+            "points": 174.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 1.83529,
             "points": 188.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 1.83555,
-            "points": 214.0,
-            "touches": 5,
-            "strength": "strong"
+            "touches": 2,
+            "strength": "medium"
           }
         ],
         "S_info": [
           {
-            "price": 1.83285,
-            "points": 56.0,
-            "touches": 7,
+            "price": 1.83316,
+            "points": 25.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 1.83305,
+            "points": 36.0,
+            "touches": 4,
             "strength": "strong"
           },
           {
-            "price": 1.83261,
-            "points": 80.0,
-            "touches": 6,
+            "price": 1.83285,
+            "points": 56.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 1.83271,
+            "points": 70.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 1.83259,
+            "points": 82.0,
+            "touches": 5,
             "strength": "strong"
           },
           {
             "price": 1.83232,
             "points": 109.0,
-            "touches": 6,
-            "strength": "strong"
-          },
-          {
-            "price": 1.83212,
-            "points": 129.0,
-            "touches": 6,
-            "strength": "strong"
-          },
-          {
-            "price": 1.83187,
-            "points": 154.0,
             "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 1.83158,
-            "points": 183.0,
-            "touches": 5,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 40.1,
-        "bars": 16598,
-        "asof": "2027-01-01 07:00:00+00:00",
+        "min_distance_points": 22.7,
+        "bars": 16614,
+        "asof": "2027-01-01 23:00:00+00:00",
         "price": 1.83341
       },
       "H4": {
@@ -6432,8 +6418,8 @@
           1.83849
         ],
         "S": [
-          1.83251,
-          1.83211,
+          1.83261,
+          1.83221,
           1.83164,
           1.83095,
           1.83032,
@@ -6479,15 +6465,15 @@
         ],
         "S_info": [
           {
-            "price": 1.83251,
-            "points": 90.0,
-            "touches": 5,
+            "price": 1.83261,
+            "points": 80.0,
+            "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 1.83211,
-            "points": 130.0,
-            "touches": 3,
+            "price": 1.83221,
+            "points": 120.0,
+            "touches": 4,
             "strength": "strong"
           },
           {
@@ -6515,9 +6501,9 @@
             "strength": "medium"
           }
         ],
-        "min_distance_points": 81.4,
-        "bars": 4033,
-        "asof": "2027-01-01 03:00:00+00:00",
+        "min_distance_points": 71.1,
+        "bars": 4037,
+        "asof": "2027-01-01 19:00:00+00:00",
         "price": 1.83341
       },
       "D1": {
@@ -6624,299 +6610,299 @@
       "M30": {
         "status": "ok",
         "R": [
-          1.10915,
-          1.10928,
-          1.1094,
-          1.10963,
-          1.10975,
-          1.10987
+          1.1083,
+          1.1084,
+          1.1085,
+          1.1088,
+          1.10896,
+          1.1091
         ],
         "S": [
-          1.10847,
           1.10794,
+          1.10784,
           1.10771,
-          1.10753,
-          1.10735,
-          1.10722
+          1.1076,
+          1.10747,
+          1.10735
         ],
         "R_info": [
           {
-            "price": 1.10915,
-            "points": 25.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 1.10928,
-            "points": 38.0,
-            "touches": 6,
-            "strength": "strong"
-          },
-          {
-            "price": 1.1094,
-            "points": 50.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 1.10963,
-            "points": 73.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.10975,
-            "points": 85.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.10987,
-            "points": 97.0,
-            "touches": 1,
-            "strength": "normal"
-          }
-        ],
-        "S_info": [
-          {
-            "price": 1.10847,
-            "points": 43.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.10794,
-            "points": 96.0,
+            "price": 1.1083,
+            "points": 12.0,
             "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 1.10771,
-            "points": 119.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 1.10753,
-            "points": 137.0,
+            "price": 1.1084,
+            "points": 22.0,
             "touches": 4,
             "strength": "strong"
           },
           {
-            "price": 1.10735,
-            "points": 155.0,
+            "price": 1.1085,
+            "points": 32.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 1.1088,
+            "points": 62.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 1.10896,
+            "points": 78.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 1.1091,
+            "points": 92.0,
+            "touches": 3,
+            "strength": "strong"
+          }
+        ],
+        "S_info": [
+          {
+            "price": 1.10794,
+            "points": 24.0,
             "touches": 1,
             "strength": "normal"
           },
           {
-            "price": 1.10722,
-            "points": 168.0,
+            "price": 1.10784,
+            "points": 34.0,
             "touches": 2,
             "strength": "medium"
+          },
+          {
+            "price": 1.10771,
+            "points": 47.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 1.1076,
+            "points": 58.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 1.10747,
+            "points": 71.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 1.10735,
+            "points": 83.0,
+            "touches": 1,
+            "strength": "normal"
           }
         ],
-        "min_distance_points": 24.6,
-        "bars": 2751,
-        "asof": "2027-01-01 08:00:00+00:00",
-        "price": 1.1089
+        "min_distance_points": 10.0,
+        "bars": 2768,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 1.10818
       },
       "H1": {
         "status": "ok",
         "R": [
-          1.10922,
-          1.1094,
-          1.10964,
-          1.10981,
-          1.11005,
-          1.11021
+          1.10847,
+          1.10865,
+          1.10877,
+          1.1089,
+          1.1091,
+          1.10922
         ],
         "S": [
-          1.10859,
-          1.10844,
-          1.10824,
-          1.10807,
           1.10784,
-          1.10753
+          1.10753,
+          1.10736,
+          1.10717,
+          1.10697,
+          1.1068
         ],
         "R_info": [
           {
-            "price": 1.10922,
-            "points": 32.0,
-            "touches": 6,
+            "price": 1.10847,
+            "points": 29.0,
+            "touches": 4,
             "strength": "strong"
           },
           {
-            "price": 1.1094,
-            "points": 50.0,
+            "price": 1.10865,
+            "points": 47.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.10877,
+            "points": 59.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 1.1089,
+            "points": 72.0,
             "touches": 5,
             "strength": "strong"
           },
           {
-            "price": 1.10964,
-            "points": 74.0,
-            "touches": 3,
-            "strength": "strong"
+            "price": 1.1091,
+            "points": 92.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
-            "price": 1.10981,
-            "points": 91.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 1.11005,
-            "points": 115.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 1.11021,
-            "points": 131.0,
-            "touches": 4,
+            "price": 1.10922,
+            "points": 104.0,
+            "touches": 5,
             "strength": "strong"
           }
         ],
         "S_info": [
           {
-            "price": 1.10859,
-            "points": 31.0,
-            "touches": 7,
-            "strength": "strong"
-          },
-          {
-            "price": 1.10844,
-            "points": 46.0,
-            "touches": 8,
-            "strength": "strong"
-          },
-          {
-            "price": 1.10824,
-            "points": 66.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 1.10807,
-            "points": 83.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
             "price": 1.10784,
-            "points": 106.0,
+            "points": 34.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.10753,
-            "points": 137.0,
-            "touches": 3,
-            "strength": "strong"
-          }
-        ],
-        "min_distance_points": 29.9,
-        "bars": 16544,
-        "asof": "2027-01-01 07:00:00+00:00",
-        "price": 1.1089
-      },
-      "H4": {
-        "status": "ok",
-        "R": [
-          1.10964,
-          1.11005,
-          1.11045,
-          1.1115,
-          1.1121,
-          1.11246
-        ],
-        "S": [
-          1.10773,
-          1.10746,
-          1.10716,
-          1.10664,
-          1.10625,
-          1.10534
-        ],
-        "R_info": [
-          {
-            "price": 1.10964,
-            "points": 74.0,
+            "points": 65.0,
             "touches": 3,
             "strength": "strong"
           },
           {
+            "price": 1.10736,
+            "points": 82.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 1.10717,
+            "points": 101.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 1.10697,
+            "points": 121.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 1.1068,
+            "points": 138.0,
+            "touches": 4,
+            "strength": "strong"
+          }
+        ],
+        "min_distance_points": 23.7,
+        "bars": 16559,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 1.10818
+      },
+      "H4": {
+        "status": "ok",
+        "R": [
+          1.1091,
+          1.1094,
+          1.10969,
+          1.11005,
+          1.11045,
+          1.1115
+        ],
+        "S": [
+          1.10746,
+          1.10716,
+          1.10664,
+          1.10625,
+          1.10534,
+          1.10503
+        ],
+        "R_info": [
+          {
+            "price": 1.1091,
+            "points": 92.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 1.1094,
+            "points": 122.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 1.10969,
+            "points": 151.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
             "price": 1.11005,
-            "points": 115.0,
+            "points": 187.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.11045,
-            "points": 155.0,
+            "points": 227.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.1115,
-            "points": 260.0,
+            "points": 332.0,
             "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 1.1121,
-            "points": 320.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 1.11246,
-            "points": 356.0,
-            "touches": 4,
             "strength": "strong"
           }
         ],
         "S_info": [
           {
-            "price": 1.10773,
-            "points": 117.0,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
             "price": 1.10746,
-            "points": 144.0,
+            "points": 72.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.10716,
-            "points": 174.0,
+            "points": 102.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.10664,
-            "points": 226.0,
+            "points": 154.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 1.10625,
-            "points": 265.0,
+            "points": 193.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 1.10534,
-            "points": 356.0,
+            "points": 284.0,
             "touches": 1,
             "strength": "normal"
+          },
+          {
+            "price": 1.10503,
+            "points": 315.0,
+            "touches": 4,
+            "strength": "strong"
           }
         ],
-        "min_distance_points": 56.0,
-        "bars": 4016,
-        "asof": "2027-01-01 03:00:00+00:00",
-        "price": 1.1089
+        "min_distance_points": 53.5,
+        "bars": 4020,
+        "asof": "2027-01-01 19:00:00+00:00",
+        "price": 1.10818
       },
       "D1": {
         "status": "ok",
@@ -7023,38 +7009,44 @@
         "status": "ok",
         "R": [
           206.43,
-          206.448,
+          206.441,
           206.483,
+          206.498,
           206.529,
-          206.577,
-          206.649
+          206.577
         ],
         "S": [
           206.253,
           206.218,
+          206.208,
           206.189,
           206.114,
-          206.068,
-          206.022
+          206.068
         ],
         "R_info": [
           {
             "price": 206.43,
             "points": 125.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
           },
           {
-            "price": 206.448,
-            "points": 143.0,
+            "price": 206.441,
+            "points": 136.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 206.483,
             "points": 178.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 206.498,
+            "points": 193.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 206.529,
@@ -7067,12 +7059,6 @@
             "points": 272.0,
             "touches": 2,
             "strength": "medium"
-          },
-          {
-            "price": 206.649,
-            "points": 344.0,
-            "touches": 3,
-            "strength": "strong"
           }
         ],
         "S_info": [
@@ -7085,14 +7071,20 @@
           {
             "price": 206.218,
             "points": 87.0,
-            "touches": 4,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 206.208,
+            "points": 97.0,
+            "touches": 3,
             "strength": "strong"
           },
           {
             "price": 206.189,
             "points": 116.0,
-            "touches": 3,
-            "strength": "strong"
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 206.114,
@@ -7105,43 +7097,49 @@
             "points": 237.0,
             "touches": 1,
             "strength": "normal"
-          },
-          {
-            "price": 206.022,
-            "points": 283.0,
-            "touches": 1,
-            "strength": "normal"
           }
         ],
-        "min_distance_points": 36.8,
-        "bars": 2729,
-        "asof": "2027-01-01 08:00:00+00:00",
+        "min_distance_points": 10.0,
+        "bars": 2756,
+        "asof": "2027-01-01 22:00:00+00:00",
         "price": 206.305
       },
       "H1": {
         "status": "ok",
         "R": [
+          206.339,
           206.43,
+          206.457,
           206.585,
           206.658,
-          206.732,
-          206.78,
-          206.808
+          206.732
         ],
         "S": [
           206.208,
+          206.189,
           206.167,
           206.138,
           206.074,
-          205.964,
-          205.892
+          205.964
         ],
         "R_info": [
           {
+            "price": 206.339,
+            "points": 34.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 206.43,
             "points": 125.0,
-            "touches": 3,
-            "strength": "strong"
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 206.457,
+            "points": 152.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 206.585,
@@ -7160,32 +7158,26 @@
             "points": 427.0,
             "touches": 1,
             "strength": "normal"
-          },
-          {
-            "price": 206.78,
-            "points": 475.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 206.808,
-            "points": 503.0,
-            "touches": 5,
-            "strength": "strong"
           }
         ],
         "S_info": [
           {
             "price": 206.208,
             "points": 97.0,
-            "touches": 5,
+            "touches": 3,
             "strength": "strong"
+          },
+          {
+            "price": 206.189,
+            "points": 116.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
             "price": 206.167,
             "points": 138.0,
-            "touches": 3,
-            "strength": "strong"
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 206.138,
@@ -7202,19 +7194,13 @@
           {
             "price": 205.964,
             "points": 341.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 205.892,
-            "points": 413.0,
-            "touches": 3,
-            "strength": "strong"
+            "touches": 1,
+            "strength": "normal"
           }
         ],
-        "min_distance_points": 56.5,
-        "bars": 16526,
-        "asof": "2027-01-01 07:00:00+00:00",
+        "min_distance_points": 28.4,
+        "bars": 16541,
+        "asof": "2027-01-01 22:00:00+00:00",
         "price": 206.305
       },
       "H4": {
@@ -7228,7 +7214,7 @@
           207.294
         ],
         "S": [
-          206.183,
+          206.189,
           205.887,
           205.821,
           205.723,
@@ -7269,14 +7255,14 @@
           {
             "price": 207.294,
             "points": 989.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
           }
         ],
         "S_info": [
           {
-            "price": 206.183,
-            "points": 122.0,
+            "price": 206.189,
+            "points": 116.0,
             "touches": 2,
             "strength": "medium"
           },
@@ -7307,13 +7293,13 @@
           {
             "price": 205.472,
             "points": 833.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
           }
         ],
-        "min_distance_points": 120.1,
-        "bars": 4015,
-        "asof": "2027-01-01 03:00:00+00:00",
+        "min_distance_points": 111.5,
+        "bars": 4019,
+        "asof": "2027-01-01 19:00:00+00:00",
         "price": 206.305
       },
       "D1": {
@@ -7423,17 +7409,17 @@
           2.3841,
           2.38452,
           2.38517,
+          2.3853,
           2.38549,
-          2.38593,
-          2.38632
+          2.38593
         ],
         "S": [
+          2.38303,
           2.38287,
-          2.38263,
+          2.38268,
           2.38219,
           2.38197,
-          2.38172,
-          2.38143
+          2.38184
         ],
         "R_info": [
           {
@@ -7451,39 +7437,45 @@
           {
             "price": 2.38517,
             "points": 175.0,
-            "touches": 5,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 2.3853,
+            "points": 188.0,
+            "touches": 4,
             "strength": "strong"
           },
           {
             "price": 2.38549,
             "points": 207.0,
-            "touches": 4,
-            "strength": "strong"
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 2.38593,
             "points": 251.0,
-            "touches": 2,
-            "strength": "medium"
-          },
-          {
-            "price": 2.38632,
-            "points": 290.0,
             "touches": 1,
             "strength": "normal"
           }
         ],
         "S_info": [
           {
-            "price": 2.38287,
-            "points": 55.0,
-            "touches": 5,
-            "strength": "strong"
+            "price": 2.38303,
+            "points": 39.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
-            "price": 2.38263,
-            "points": 79.0,
-            "touches": 5,
+            "price": 2.38287,
+            "points": 55.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
+            "price": 2.38268,
+            "points": 74.0,
+            "touches": 4,
             "strength": "strong"
           },
           {
@@ -7495,25 +7487,19 @@
           {
             "price": 2.38197,
             "points": 145.0,
-            "touches": 3,
-            "strength": "strong"
+            "touches": 2,
+            "strength": "medium"
           },
           {
-            "price": 2.38172,
-            "points": 170.0,
-            "touches": 6,
-            "strength": "strong"
-          },
-          {
-            "price": 2.38143,
-            "points": 199.0,
-            "touches": 6,
-            "strength": "strong"
+            "price": 2.38184,
+            "points": 158.0,
+            "touches": 2,
+            "strength": "medium"
           }
         ],
-        "min_distance_points": 44.6,
-        "bars": 2751,
-        "asof": "2027-01-01 08:00:00+00:00",
+        "min_distance_points": 10.0,
+        "bars": 2767,
+        "asof": "2027-01-01 23:00:00+00:00",
         "price": 2.38342
       },
       "H1": {
@@ -7521,18 +7507,18 @@
         "R": [
           2.38452,
           2.38524,
+          2.38549,
           2.3861,
-          2.38713,
-          2.38751,
-          2.38808
+          2.38632,
+          2.38713
         ],
         "S": [
+          2.38281,
           2.38263,
           2.38219,
+          2.38193,
           2.38172,
-          2.3813,
-          2.38089,
-          2.38003
+          2.38154
         ],
         "R_info": [
           {
@@ -7544,75 +7530,75 @@
           {
             "price": 2.38524,
             "points": 182.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 2.38549,
+            "points": 207.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 2.3861,
             "points": 268.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 2.38632,
+            "points": 290.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 2.38713,
             "points": 371.0,
             "touches": 2,
             "strength": "medium"
-          },
-          {
-            "price": 2.38751,
-            "points": 409.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 2.38808,
-            "points": 466.0,
-            "touches": 4,
-            "strength": "strong"
           }
         ],
         "S_info": [
           {
+            "price": 2.38281,
+            "points": 61.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 2.38263,
             "points": 79.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 2.38219,
             "points": 123.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 2.38193,
+            "points": 149.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 2.38172,
             "points": 170.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 2.3813,
-            "points": 212.0,
-            "touches": 7,
-            "strength": "strong"
-          },
-          {
-            "price": 2.38089,
-            "points": 253.0,
-            "touches": 6,
-            "strength": "strong"
-          },
-          {
-            "price": 2.38003,
-            "points": 339.0,
             "touches": 1,
             "strength": "normal"
+          },
+          {
+            "price": 2.38154,
+            "points": 188.0,
+            "touches": 2,
+            "strength": "medium"
           }
         ],
-        "min_distance_points": 73.1,
-        "bars": 16588,
-        "asof": "2027-01-01 07:00:00+00:00",
+        "min_distance_points": 34.0,
+        "bars": 16604,
+        "asof": "2027-01-01 23:00:00+00:00",
         "price": 2.38342
       },
       "H4": {
@@ -7709,9 +7695,9 @@
             "strength": "medium"
           }
         ],
-        "min_distance_points": 122.3,
-        "bars": 4028,
-        "asof": "2027-01-01 03:00:00+00:00",
+        "min_distance_points": 114.3,
+        "bars": 4032,
+        "asof": "2027-01-01 19:00:00+00:00",
         "price": 2.38342
       },
       "D1": {
@@ -7804,165 +7790,179 @@
       "M30": {
         "status": "ok",
         "R": [
-          1.26784,
           1.27021,
           1.27037,
           1.27105,
           1.27146,
-          1.27273
+          1.27273,
+          1.27343
         ],
         "S": [
+          1.2668,
+          1.26661,
           1.26629
         ],
         "R_info": [
           {
-            "price": 1.26784,
-            "points": 115.6,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
             "price": 1.27021,
-            "points": 352.4,
+            "points": 251.2,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.27037,
-            "points": 368.5,
+            "points": 267.3,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.27105,
-            "points": 436.3,
+            "points": 335.1,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.27146,
-            "points": 476.7,
+            "points": 375.6,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 1.27273,
-            "points": 604.6,
+            "points": 503.4,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.27343,
+            "points": 573.1,
             "touches": 1,
             "strength": "normal"
           }
         ],
         "S_info": [
           {
+            "price": 1.2668,
+            "points": 89.9,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.26661,
+            "points": 109.2,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 1.26629,
-            "points": 40.1,
+            "points": 141.3,
             "touches": 1,
             "strength": "normal"
           }
         ],
         "min_distance_points": 18.8,
-        "bars": 2723,
-        "asof": "2027-01-01 04:30:00+00:00",
-        "price": 1.26669
+        "bars": 2724,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 1.2677
       },
       "H1": {
         "status": "ok",
         "R": [
-          1.26696,
-          1.26711,
-          1.26744,
-          1.26772,
-          1.26784,
-          1.26799
+          1.26799,
+          1.2685,
+          1.26863,
+          1.26886,
+          1.26904,
+          1.26924
         ],
         "S": [
-          1.26629,
-          1.26616,
-          1.266,
-          1.26574,
-          1.26555,
-          1.26542
+          1.26741,
+          1.26728,
+          1.26711,
+          1.26695,
+          1.26677,
+          1.26661
         ],
         "R_info": [
           {
-            "price": 1.26696,
-            "points": 27.3,
-            "touches": 4,
-            "strength": "strong"
+            "price": 1.26799,
+            "points": 28.9,
+            "touches": 1,
+            "strength": "normal"
           },
           {
-            "price": 1.26711,
-            "points": 41.7,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 1.26744,
-            "points": 75.5,
+            "price": 1.2685,
+            "points": 80.4,
             "touches": 2,
             "strength": "medium"
           },
           {
-            "price": 1.26772,
-            "points": 102.8,
-            "touches": 4,
+            "price": 1.26863,
+            "points": 93.3,
+            "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 1.26784,
-            "points": 115.6,
-            "touches": 4,
+            "price": 1.26886,
+            "points": 115.8,
+            "touches": 3,
             "strength": "strong"
           },
           {
-            "price": 1.26799,
-            "points": 130.1,
-            "touches": 1,
-            "strength": "normal"
+            "price": 1.26904,
+            "points": 133.5,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 1.26924,
+            "points": 154.5,
+            "touches": 5,
+            "strength": "strong"
           }
         ],
         "S_info": [
           {
-            "price": 1.26629,
-            "points": 40.1,
-            "touches": 1,
-            "strength": "normal"
+            "price": 1.26741,
+            "points": 28.9,
+            "touches": 4,
+            "strength": "strong"
           },
           {
-            "price": 1.26616,
-            "points": 52.9,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
-            "price": 1.266,
-            "points": 69.0,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
-            "price": 1.26574,
-            "points": 94.6,
+            "price": 1.26728,
+            "points": 41.8,
             "touches": 2,
             "strength": "medium"
           },
           {
-            "price": 1.26555,
-            "points": 113.8,
+            "price": 1.26711,
+            "points": 59.4,
             "touches": 2,
             "strength": "medium"
           },
           {
-            "price": 1.26542,
-            "points": 126.6,
+            "price": 1.26695,
+            "points": 75.5,
             "touches": 1,
             "strength": "normal"
+          },
+          {
+            "price": 1.26677,
+            "points": 93.2,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
+            "price": 1.26661,
+            "points": 109.2,
+            "touches": 4,
+            "strength": "strong"
           }
         ],
         "min_distance_points": 24.3,
-        "bars": 16519,
-        "asof": "2027-01-01 04:00:00+00:00",
-        "price": 1.26669
+        "bars": 16520,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 1.2677
       },
       "H4": {
         "status": "ok",
@@ -8175,12 +8175,12 @@
           0.77039
         ],
         "S": [
+          0.76882,
           0.76858,
           0.76826,
           0.76811,
           0.76798,
-          0.76785,
-          0.76768
+          0.76785
         ],
         "R_info": [
           {
@@ -8222,6 +8222,12 @@
         ],
         "S_info": [
           {
+            "price": 0.76882,
+            "points": 11.0,
+            "touches": 3,
+            "strength": "strong"
+          },
+          {
             "price": 0.76858,
             "points": 35.0,
             "touches": 5,
@@ -8250,17 +8256,11 @@
             "points": 108.0,
             "touches": 1,
             "strength": "normal"
-          },
-          {
-            "price": 0.76768,
-            "points": 125.0,
-            "touches": 2,
-            "strength": "medium"
           }
         ],
-        "min_distance_points": 13.4,
-        "bars": 2761,
-        "asof": "2027-01-01 08:00:00+00:00",
+        "min_distance_points": 10.0,
+        "bars": 2777,
+        "asof": "2027-01-01 23:00:00+00:00",
         "price": 0.76893
       },
       "H1": {
@@ -8274,12 +8274,12 @@
           0.77123
         ],
         "S": [
+          0.76882,
           0.76858,
           0.76798,
           0.76785,
           0.76767,
-          0.76739,
-          0.76697
+          0.76739
         ],
         "R_info": [
           {
@@ -8321,6 +8321,12 @@
         ],
         "S_info": [
           {
+            "price": 0.76882,
+            "points": 11.0,
+            "touches": 2,
+            "strength": "medium"
+          },
+          {
             "price": 0.76858,
             "points": 35.0,
             "touches": 4,
@@ -8349,17 +8355,11 @@
             "points": 154.0,
             "touches": 2,
             "strength": "medium"
-          },
-          {
-            "price": 0.76697,
-            "points": 196.0,
-            "touches": 1,
-            "strength": "normal"
           }
         ],
-        "min_distance_points": 21.4,
-        "bars": 16598,
-        "asof": "2027-01-01 07:00:00+00:00",
+        "min_distance_points": 10.0,
+        "bars": 16614,
+        "asof": "2027-01-01 23:00:00+00:00",
         "price": 0.76893
       },
       "H4": {
@@ -8442,9 +8442,9 @@
             "strength": "normal"
           }
         ],
-        "min_distance_points": 43.4,
-        "bars": 4034,
-        "asof": "2027-01-01 03:00:00+00:00",
+        "min_distance_points": 42.3,
+        "bars": 4038,
+        "asof": "2027-01-01 19:00:00+00:00",
         "price": 0.76893
       },
       "D1": {
@@ -8523,299 +8523,299 @@
       "M30": {
         "status": "ok",
         "R": [
+          0.46497,
+          0.4651,
+          0.4652,
           0.46532,
           0.46545,
-          0.46558,
-          0.46568,
-          0.4658,
-          0.46591
+          0.46558
         ],
         "S": [
-          0.46509,
-          0.46499,
-          0.46486,
-          0.46475,
-          0.46464,
-          0.46453
+          0.46471,
+          0.4646,
+          0.46448,
+          0.46435,
+          0.46424,
+          0.46411
         ],
         "R_info": [
           {
+            "price": 0.46497,
+            "points": 15.0,
+            "touches": 7,
+            "strength": "strong"
+          },
+          {
+            "price": 0.4651,
+            "points": 28.0,
+            "touches": 8,
+            "strength": "strong"
+          },
+          {
+            "price": 0.4652,
+            "points": 38.0,
+            "touches": 11,
+            "strength": "strong"
+          },
+          {
             "price": 0.46532,
-            "points": 12.0,
+            "points": 50.0,
             "touches": 14,
             "strength": "strong"
           },
           {
             "price": 0.46545,
-            "points": 25.0,
+            "points": 63.0,
             "touches": 10,
             "strength": "strong"
           },
           {
             "price": 0.46558,
-            "points": 38.0,
+            "points": 76.0,
             "touches": 13,
-            "strength": "strong"
-          },
-          {
-            "price": 0.46568,
-            "points": 48.0,
-            "touches": 17,
-            "strength": "strong"
-          },
-          {
-            "price": 0.4658,
-            "points": 60.0,
-            "touches": 11,
-            "strength": "strong"
-          },
-          {
-            "price": 0.46591,
-            "points": 71.0,
-            "touches": 7,
             "strength": "strong"
           }
         ],
         "S_info": [
           {
-            "price": 0.46509,
+            "price": 0.46471,
             "points": 11.0,
-            "touches": 4,
+            "touches": 8,
             "strength": "strong"
           },
           {
-            "price": 0.46499,
-            "points": 21.0,
-            "touches": 6,
+            "price": 0.4646,
+            "points": 22.0,
+            "touches": 9,
             "strength": "strong"
           },
           {
-            "price": 0.46486,
+            "price": 0.46448,
             "points": 34.0,
             "touches": 9,
             "strength": "strong"
           },
           {
-            "price": 0.46475,
-            "points": 45.0,
+            "price": 0.46435,
+            "points": 47.0,
             "touches": 9,
             "strength": "strong"
           },
           {
-            "price": 0.46464,
-            "points": 56.0,
-            "touches": 10,
-            "strength": "strong"
-          },
-          {
-            "price": 0.46453,
-            "points": 67.0,
-            "touches": 10,
-            "strength": "strong"
-          }
-        ],
-        "min_distance_points": 11.0,
-        "bars": 2754,
-        "asof": "2027-01-01 08:00:00+00:00",
-        "price": 0.4652
-      },
-      "H1": {
-        "status": "ok",
-        "R": [
-          0.46535,
-          0.4655,
-          0.4656,
-          0.46572,
-          0.46583,
-          0.466
-        ],
-        "S": [
-          0.465,
-          0.46484,
-          0.46473,
-          0.4646,
-          0.46449,
-          0.46432
-        ],
-        "R_info": [
-          {
-            "price": 0.46535,
-            "points": 15.0,
-            "touches": 18,
-            "strength": "strong"
-          },
-          {
-            "price": 0.4655,
-            "points": 30.0,
-            "touches": 15,
-            "strength": "strong"
-          },
-          {
-            "price": 0.4656,
-            "points": 40.0,
-            "touches": 15,
-            "strength": "strong"
-          },
-          {
-            "price": 0.46572,
-            "points": 52.0,
-            "touches": 16,
-            "strength": "strong"
-          },
-          {
-            "price": 0.46583,
-            "points": 63.0,
+            "price": 0.46424,
+            "points": 58.0,
             "touches": 11,
             "strength": "strong"
           },
           {
-            "price": 0.466,
-            "points": 80.0,
+            "price": 0.46411,
+            "points": 71.0,
             "touches": 7,
+            "strength": "strong"
+          }
+        ],
+        "min_distance_points": 10.0,
+        "bars": 2772,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 0.46482
+      },
+      "H1": {
+        "status": "ok",
+        "R": [
+          0.46494,
+          0.4651,
+          0.46521,
+          0.46531,
+          0.46542,
+          0.46553
+        ],
+        "S": [
+          0.4647,
+          0.4646,
+          0.46449,
+          0.46432,
+          0.46422,
+          0.46411
+        ],
+        "R_info": [
+          {
+            "price": 0.46494,
+            "points": 12.0,
+            "touches": 16,
+            "strength": "strong"
+          },
+          {
+            "price": 0.4651,
+            "points": 28.0,
+            "touches": 9,
+            "strength": "strong"
+          },
+          {
+            "price": 0.46521,
+            "points": 39.0,
+            "touches": 13,
+            "strength": "strong"
+          },
+          {
+            "price": 0.46531,
+            "points": 49.0,
+            "touches": 19,
+            "strength": "strong"
+          },
+          {
+            "price": 0.46542,
+            "points": 60.0,
+            "touches": 16,
+            "strength": "strong"
+          },
+          {
+            "price": 0.46553,
+            "points": 71.0,
+            "touches": 12,
             "strength": "strong"
           }
         ],
         "S_info": [
           {
-            "price": 0.465,
-            "points": 20.0,
-            "touches": 5,
-            "strength": "strong"
-          },
-          {
-            "price": 0.46484,
-            "points": 36.0,
-            "touches": 7,
-            "strength": "strong"
-          },
-          {
-            "price": 0.46473,
-            "points": 47.0,
-            "touches": 11,
+            "price": 0.4647,
+            "points": 12.0,
+            "touches": 9,
             "strength": "strong"
           },
           {
             "price": 0.4646,
-            "points": 60.0,
+            "points": 22.0,
             "touches": 13,
             "strength": "strong"
           },
           {
             "price": 0.46449,
-            "points": 71.0,
+            "points": 33.0,
             "touches": 10,
             "strength": "strong"
           },
           {
             "price": 0.46432,
-            "points": 88.0,
+            "points": 50.0,
+            "touches": 10,
+            "strength": "strong"
+          },
+          {
+            "price": 0.46422,
+            "points": 60.0,
+            "touches": 11,
+            "strength": "strong"
+          },
+          {
+            "price": 0.46411,
+            "points": 71.0,
             "touches": 10,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 14.5,
-        "bars": 16604,
-        "asof": "2027-01-01 07:00:00+00:00",
-        "price": 0.4652
+        "min_distance_points": 10.0,
+        "bars": 16619,
+        "asof": "2027-01-01 22:00:00+00:00",
+        "price": 0.46482
       },
       "H4": {
         "status": "ok",
         "R": [
+          0.46512,
+          0.4653,
+          0.46545,
           0.46561,
           0.4658,
-          0.466,
-          0.4662,
-          0.46648,
-          0.4667
+          0.466
         ],
         "S": [
-          0.46456,
           0.46432,
           0.46406,
           0.46372,
           0.46353,
-          0.4632
+          0.4632,
+          0.46299
         ],
         "R_info": [
           {
+            "price": 0.46512,
+            "points": 30.0,
+            "touches": 6,
+            "strength": "strong"
+          },
+          {
+            "price": 0.4653,
+            "points": 48.0,
+            "touches": 6,
+            "strength": "strong"
+          },
+          {
+            "price": 0.46545,
+            "points": 63.0,
+            "touches": 6,
+            "strength": "strong"
+          },
+          {
             "price": 0.46561,
-            "points": 41.0,
+            "points": 79.0,
             "touches": 4,
             "strength": "strong"
           },
           {
             "price": 0.4658,
-            "points": 60.0,
+            "points": 98.0,
             "touches": 3,
             "strength": "strong"
           },
           {
             "price": 0.466,
-            "points": 80.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 0.4662,
-            "points": 100.0,
-            "touches": 6,
-            "strength": "strong"
-          },
-          {
-            "price": 0.46648,
-            "points": 128.0,
+            "points": 118.0,
             "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 0.4667,
-            "points": 150.0,
-            "touches": 4,
             "strength": "strong"
           }
         ],
         "S_info": [
           {
-            "price": 0.46456,
-            "points": 64.0,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
             "price": 0.46432,
-            "points": 88.0,
+            "points": 50.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.46406,
-            "points": 114.0,
+            "points": 76.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.46372,
-            "points": 148.0,
+            "points": 110.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.46353,
-            "points": 167.0,
+            "points": 129.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 0.4632,
-            "points": 200.0,
+            "points": 162.0,
             "touches": 2,
             "strength": "medium"
+          },
+          {
+            "price": 0.46299,
+            "points": 183.0,
+            "touches": 3,
+            "strength": "strong"
           }
         ],
-        "min_distance_points": 31.1,
-        "bars": 4038,
-        "asof": "2027-01-01 03:00:00+00:00",
-        "price": 0.4652
+        "min_distance_points": 27.2,
+        "bars": 4042,
+        "asof": "2027-01-01 19:00:00+00:00",
+        "price": 0.46482
       },
       "D1": {
         "status": "ok",
@@ -8921,7 +8921,7 @@
       "M30": {
         "status": "ok",
         "R": [
-          86.557,
+          86.554,
           86.567,
           86.583,
           86.599,
@@ -8929,7 +8929,7 @@
           86.633
         ],
         "S": [
-          86.516,
+          86.523,
           86.505,
           86.479,
           86.448,
@@ -8938,8 +8938,8 @@
         ],
         "R_info": [
           {
-            "price": 86.557,
-            "points": 20.0,
+            "price": 86.554,
+            "points": 17.0,
             "touches": 3,
             "strength": "strong"
           },
@@ -8976,8 +8976,8 @@
         ],
         "S_info": [
           {
-            "price": 86.516,
-            "points": 21.0,
+            "price": 86.523,
+            "points": 14.0,
             "touches": 3,
             "strength": "strong"
           },
@@ -9012,9 +9012,9 @@
             "strength": "strong"
           }
         ],
-        "min_distance_points": 18.8,
-        "bars": 2731,
-        "asof": "2027-01-01 08:00:00+00:00",
+        "min_distance_points": 10.0,
+        "bars": 2746,
+        "asof": "2027-01-01 22:00:00+00:00",
         "price": 86.537
       },
       "H1": {
@@ -9022,18 +9022,18 @@
         "R": [
           86.564,
           86.616,
+          86.628,
           86.643,
-          86.667,
-          86.684,
-          86.701
+          86.655,
+          86.667
         ],
         "S": [
-          86.507,
+          86.514,
+          86.504,
           86.488,
           86.475,
           86.456,
-          86.438,
-          86.421
+          86.438
         ],
         "R_info": [
           {
@@ -9045,45 +9045,51 @@
           {
             "price": 86.616,
             "points": 79.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 86.628,
+            "points": 91.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 86.643,
             "points": 106.0,
-            "touches": 5,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 86.655,
+            "points": 118.0,
+            "touches": 3,
             "strength": "strong"
           },
           {
             "price": 86.667,
             "points": 130.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 86.684,
-            "points": 147.0,
-            "touches": 4,
-            "strength": "strong"
-          },
-          {
-            "price": 86.701,
-            "points": 164.0,
-            "touches": 5,
-            "strength": "strong"
+            "touches": 2,
+            "strength": "medium"
           }
         ],
         "S_info": [
           {
-            "price": 86.507,
-            "points": 30.0,
-            "touches": 10,
+            "price": 86.514,
+            "points": 23.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 86.504,
+            "points": 33.0,
+            "touches": 9,
             "strength": "strong"
           },
           {
             "price": 86.488,
             "points": 49.0,
-            "touches": 7,
+            "touches": 5,
             "strength": "strong"
           },
           {
@@ -9103,17 +9109,11 @@
             "points": 99.0,
             "touches": 2,
             "strength": "medium"
-          },
-          {
-            "price": 86.421,
-            "points": 116.0,
-            "touches": 7,
-            "strength": "strong"
           }
         ],
-        "min_distance_points": 26.2,
-        "bars": 16532,
-        "asof": "2027-01-01 07:00:00+00:00",
+        "min_distance_points": 19.6,
+        "bars": 16547,
+        "asof": "2027-01-01 22:00:00+00:00",
         "price": 86.537
       },
       "H4": {
@@ -9210,9 +9210,9 @@
             "strength": "strong"
           }
         ],
-        "min_distance_points": 67.7,
-        "bars": 4017,
-        "asof": "2027-01-01 03:00:00+00:00",
+        "min_distance_points": 65.6,
+        "bars": 4021,
+        "asof": "2027-01-01 19:00:00+00:00",
         "price": 86.537
       },
       "D1": {
@@ -9397,8 +9397,8 @@
           }
         ],
         "min_distance_points": 10.0,
-        "bars": 2759,
-        "asof": "2027-01-01 08:00:00+00:00",
+        "bars": 2775,
+        "asof": "2027-01-01 23:00:00+00:00",
         "price": 0.53189
       },
       "H1": {
@@ -9474,9 +9474,9 @@
             "strength": "normal"
           }
         ],
-        "min_distance_points": 12.1,
-        "bars": 16602,
-        "asof": "2027-01-01 07:00:00+00:00",
+        "min_distance_points": 10.0,
+        "bars": 16618,
+        "asof": "2027-01-01 23:00:00+00:00",
         "price": 0.53189
       },
       "H4": {
@@ -9538,9 +9538,9 @@
             "strength": "normal"
           }
         ],
-        "min_distance_points": 30.7,
-        "bars": 4036,
-        "asof": "2027-01-01 03:00:00+00:00",
+        "min_distance_points": 28.8,
+        "bars": 4040,
+        "asof": "2027-01-01 19:00:00+00:00",
         "price": 0.53189
       },
       "D1": {
@@ -9612,8 +9612,10 @@
       "M30": {
         "status": "ok",
         "R": [
+          1.44663,
           1.447,
           1.44721,
+          1.44732,
           1.44854,
           1.44923
         ],
@@ -9621,11 +9623,17 @@
           1.4458,
           1.4455,
           1.4438,
+          1.4437,
           1.4434,
-          1.4431,
-          1.44286
+          1.4431
         ],
         "R_info": [
+          {
+            "price": 1.44663,
+            "points": 23.0,
+            "touches": 1,
+            "strength": "normal"
+          },
           {
             "price": 1.447,
             "points": 60.0,
@@ -9635,8 +9643,14 @@
           {
             "price": 1.44721,
             "points": 81.0,
-            "touches": 3,
-            "strength": "strong"
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.44732,
+            "points": 92.0,
+            "touches": 2,
+            "strength": "medium"
           },
           {
             "price": 1.44854,
@@ -9667,8 +9681,14 @@
           {
             "price": 1.4438,
             "points": 260.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.4437,
+            "points": 270.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 1.4434,
@@ -9681,48 +9701,54 @@
             "points": 330.0,
             "touches": 1,
             "strength": "normal"
-          },
-          {
-            "price": 1.44286,
-            "points": 354.0,
-            "touches": 2,
-            "strength": "medium"
           }
         ],
-        "min_distance_points": 31.7,
-        "bars": 2755,
-        "asof": "2027-01-01 08:00:00+00:00",
+        "min_distance_points": 10.0,
+        "bars": 2773,
+        "asof": "2027-01-01 23:00:00+00:00",
         "price": 1.4464
       },
       "H1": {
         "status": "ok",
         "R": [
+          1.44663,
           1.447,
-          1.44721,
+          1.44717,
+          1.44732,
           1.44785,
-          1.44845,
-          1.44923,
-          1.45027
+          1.44845
         ],
         "S": [
           1.4458,
           1.444,
           1.4432,
+          1.4431,
           1.4428,
-          1.4426,
-          1.4423
+          1.4427
         ],
         "R_info": [
           {
-            "price": 1.447,
-            "points": 60.0,
+            "price": 1.44663,
+            "points": 23.0,
             "touches": 2,
             "strength": "medium"
           },
           {
-            "price": 1.44721,
-            "points": 81.0,
-            "touches": 6,
+            "price": 1.447,
+            "points": 60.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.44717,
+            "points": 77.0,
+            "touches": 4,
+            "strength": "strong"
+          },
+          {
+            "price": 1.44732,
+            "points": 92.0,
+            "touches": 3,
             "strength": "strong"
           },
           {
@@ -9736,18 +9762,6 @@
             "points": 205.0,
             "touches": 2,
             "strength": "medium"
-          },
-          {
-            "price": 1.44923,
-            "points": 283.0,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
-            "price": 1.45027,
-            "points": 387.0,
-            "touches": 1,
-            "strength": "normal"
           }
         ],
         "S_info": [
@@ -9766,37 +9780,37 @@
           {
             "price": 1.4432,
             "points": 320.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 1.4431,
+            "points": 330.0,
+            "touches": 1,
+            "strength": "normal"
           },
           {
             "price": 1.4428,
             "points": 360.0,
-            "touches": 2,
-            "strength": "medium"
+            "touches": 1,
+            "strength": "normal"
           },
           {
-            "price": 1.4426,
-            "points": 380.0,
-            "touches": 3,
-            "strength": "strong"
-          },
-          {
-            "price": 1.4423,
-            "points": 410.0,
+            "price": 1.4427,
+            "points": 370.0,
             "touches": 1,
             "strength": "normal"
           }
         ],
-        "min_distance_points": 37.6,
-        "bars": 16614,
-        "asof": "2027-01-01 07:00:00+00:00",
+        "min_distance_points": 10.0,
+        "bars": 16630,
+        "asof": "2027-01-01 23:00:00+00:00",
         "price": 1.4464
       },
       "H4": {
         "status": "ok",
         "R": [
-          1.44717,
+          1.447,
           1.44845,
           1.44923,
           1.45157,
@@ -9813,9 +9827,9 @@
         ],
         "R_info": [
           {
-            "price": 1.44717,
-            "points": 77.0,
-            "touches": 3,
+            "price": 1.447,
+            "points": 60.0,
+            "touches": 4,
             "strength": "strong"
           },
           {
@@ -9887,9 +9901,9 @@
             "strength": "medium"
           }
         ],
-        "min_distance_points": 57.9,
-        "bars": 4046,
-        "asof": "2027-01-01 03:00:00+00:00",
+        "min_distance_points": 53.0,
+        "bars": 4050,
+        "asof": "2027-01-01 19:00:00+00:00",
         "price": 1.4464
       },
       "D1": {
@@ -10450,15 +10464,15 @@
             "strength": "normal"
           }
         ],
-        "min_distance_points": 15.6,
-        "bars": 2717,
-        "asof": "2027-01-01 08:00:00+00:00",
+        "min_distance_points": 10.0,
+        "bars": 2744,
+        "asof": "2027-01-01 21:30:00+00:00",
         "price": 162.55
       },
       "H1": {
         "status": "ok",
         "R": [
-          162.579,
+          162.574,
           162.6,
           162.619,
           162.646,
@@ -10471,12 +10485,12 @@
           162.414,
           162.356,
           162.308,
-          162.286
+          162.297
         ],
         "R_info": [
           {
-            "price": 162.579,
-            "points": 29.0,
+            "price": 162.574,
+            "points": 24.0,
             "touches": 2,
             "strength": "medium"
           },
@@ -10539,119 +10553,119 @@
           {
             "price": 162.308,
             "points": 242.0,
-            "touches": 4,
-            "strength": "strong"
+            "touches": 1,
+            "strength": "normal"
           },
           {
-            "price": 162.286,
-            "points": 264.0,
-            "touches": 4,
+            "price": 162.297,
+            "points": 253.0,
+            "touches": 3,
             "strength": "strong"
           }
         ],
-        "min_distance_points": 27.8,
-        "bars": 16426,
-        "asof": "2027-01-01 07:00:00+00:00",
+        "min_distance_points": 20.5,
+        "bars": 16440,
+        "asof": "2027-01-01 21:00:00+00:00",
         "price": 162.55
       },
       "H4": {
         "status": "ok",
         "R": [
+          162.6,
+          162.708,
+          162.795,
           162.841,
           162.912,
-          163.239,
-          163.739,
-          163.904,
-          163.949
+          162.989
         ],
         "S": [
-          162.662,
           162.286,
           162.24,
           162.188,
           162.037,
-          161.977
+          161.977,
+          161.885
         ],
         "R_info": [
           {
+            "price": 162.6,
+            "points": 50.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 162.708,
+            "points": 158.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 162.795,
+            "points": 245.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
             "price": 162.841,
-            "points": 91.0,
+            "points": 291.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 162.912,
-            "points": 162.0,
+            "points": 362.0,
             "touches": 1,
             "strength": "normal"
           },
           {
-            "price": 163.239,
-            "points": 489.0,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
-            "price": 163.739,
-            "points": 989.0,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
-            "price": 163.904,
-            "points": 1154.0,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
-            "price": 163.949,
-            "points": 1199.0,
+            "price": 162.989,
+            "points": 439.0,
             "touches": 1,
             "strength": "normal"
           }
         ],
         "S_info": [
           {
-            "price": 162.662,
-            "points": 88.0,
-            "touches": 1,
-            "strength": "normal"
-          },
-          {
             "price": 162.286,
-            "points": 464.0,
+            "points": 264.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 162.24,
-            "points": 510.0,
+            "points": 310.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 162.188,
-            "points": 562.0,
+            "points": 362.0,
             "touches": 2,
             "strength": "medium"
           },
           {
             "price": 162.037,
-            "points": 713.0,
+            "points": 513.0,
             "touches": 1,
             "strength": "normal"
           },
           {
             "price": 161.977,
-            "points": 773.0,
+            "points": 573.0,
+            "touches": 1,
+            "strength": "normal"
+          },
+          {
+            "price": 161.885,
+            "points": 665.0,
             "touches": 1,
             "strength": "normal"
           }
         ],
-        "min_distance_points": 53.7,
-        "bars": 3983,
-        "asof": "2026-12-31 19:00:00+00:00",
-        "price": 162.75
+        "min_distance_points": 49.0,
+        "bars": 3986,
+        "asof": "2027-01-01 15:00:00+00:00",
+        "price": 162.55
       },
       "D1": {
         "status": "ok",
